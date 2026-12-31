@@ -34,6 +34,7 @@ Five pages: the gap, who gets the work instead, what gets in the way, a what-if 
 ## What is in here
 | File | What it does |
 |---|---|
+| `Talent-Without-Access-Dashboard.zip` | Interactive Power BI dashboard, five pages. Unzip it and open the `.pbip` file in Power BI Desktop. The data is already loaded, so there is no need to refresh |
 | `talent_without_access.ipynb` | The full analysis, already run |
 | `prepare_dashboard_data.py` | Builds the small tables behind the dashboard |
 | `data/` | Source files that can be shared, plus the clean tables |
