@@ -1,0 +1,270 @@
+year,type,country,share
+2020,Data entry,Bangladesh,20.3652
+2020,Data entry,Egypt,0.4695
+2020,Data entry,Ghana,0.3232
+2020,Data entry,India,24.9594
+2020,Data entry,Kenya,1.1382
+2020,Data entry,Nigeria,0.9621
+2020,Data entry,Pakistan,10.7776
+2020,Data entry,Philippines,11.965
+2020,Data entry,South Africa,0.293
+2020,Creative,Bangladesh,21.4896
+2020,Creative,Egypt,1.9833
+2020,Creative,Ghana,0.0131
+2020,Creative,India,22.7265
+2020,Creative,Kenya,0.0717
+2020,Creative,Nigeria,0.3053
+2020,Creative,Pakistan,11.0584
+2020,Creative,Philippines,3.5773
+2020,Creative,South Africa,0.3674
+2020,Professional,Bangladesh,3.6122
+2020,Professional,Egypt,1.1487
+2020,Professional,Ghana,0.0271
+2020,Professional,India,15.7511
+2020,Professional,Kenya,1.2252
+2020,Professional,Nigeria,1.7473
+2020,Professional,Pakistan,8.8984
+2020,Professional,Philippines,4.5207
+2020,Professional,South Africa,0.2977
+2020,Sales and marketing,Bangladesh,9.7023
+2020,Sales and marketing,Egypt,0.7328
+2020,Sales and marketing,Ghana,0.0149
+2020,Sales and marketing,India,44.4343
+2020,Sales and marketing,Kenya,0.1997
+2020,Sales and marketing,Nigeria,0.5863
+2020,Sales and marketing,Pakistan,5.2816
+2020,Sales and marketing,Philippines,2.681
+2020,Sales and marketing,South Africa,0.8275
+2020,Software,Bangladesh,4.5282
+2020,Software,Egypt,1.5007
+2020,Software,Ghana,0.005
+2020,Software,India,47.3556
+2020,Software,Kenya,0.2035
+2020,Software,Nigeria,0.4609
+2020,Software,Pakistan,12.5559
+2020,Software,Philippines,0.9432
+2020,Software,South Africa,0.1301
+2020,Writing,Bangladesh,10.2088
+2020,Writing,Egypt,2.0378
+2020,Writing,Ghana,0.0275
+2020,Writing,India,11.7259
+2020,Writing,Kenya,9.984
+2020,Writing,Nigeria,1.7203
+2020,Writing,Pakistan,16.1748
+2020,Writing,Philippines,1.9814
+2020,Writing,South Africa,0.3922
+2021,Data entry,Bangladesh,19.8066
+2021,Data entry,Egypt,0.5652
+2021,Data entry,Ghana,0.2098
+2021,Data entry,India,20.0485
+2021,Data entry,Kenya,0.7593
+2021,Data entry,Nigeria,1.1793
+2021,Data entry,Pakistan,13.1344
+2021,Data entry,Philippines,9.3587
+2021,Data entry,South Africa,0.3068
+2021,Creative,Bangladesh,24.8355
+2021,Creative,Egypt,3.1245
+2021,Creative,Ghana,0.0144
+2021,Creative,India,17.5157
+2021,Creative,Kenya,0.0958
+2021,Creative,Nigeria,0.3613
+2021,Creative,Pakistan,11.9789
+2021,Creative,Philippines,3.5257
+2021,Creative,South Africa,0.2278
+2021,Professional,Bangladesh,0.6661
+2021,Professional,Egypt,2.5685
+2021,Professional,India,14.8732
+2021,Professional,Kenya,1.3494
+2021,Professional,Nigeria,4.0504
+2021,Professional,Pakistan,15.7999
+2021,Professional,Philippines,3.7418
+2021,Professional,South Africa,0.0894
+2021,Sales and marketing,Bangladesh,11.4149
+2021,Sales and marketing,Egypt,0.53
+2021,Sales and marketing,Ghana,0.0111
+2021,Sales and marketing,India,44.606
+2021,Sales and marketing,Kenya,0.3504
+2021,Sales and marketing,Nigeria,0.4597
+2021,Sales and marketing,Pakistan,6.7418
+2021,Sales and marketing,Philippines,2.5646
+2021,Sales and marketing,South Africa,0.219
+2021,Software,Bangladesh,4.8401
+2021,Software,Egypt,1.5618
+2021,Software,Ghana,0.0084
+2021,Software,India,36.0984
+2021,Software,Kenya,0.3351
+2021,Software,Nigeria,0.3728
+2021,Software,Pakistan,13.4626
+2021,Software,Philippines,1.0704
+2021,Software,South Africa,0.0521
+2021,Writing,Bangladesh,13.5498
+2021,Writing,Egypt,1.1202
+2021,Writing,Ghana,0.0602
+2021,Writing,India,11.1933
+2021,Writing,Kenya,9.576
+2021,Writing,Nigeria,1.8693
+2021,Writing,Pakistan,22.1833
+2021,Writing,Philippines,1.7517
+2021,Writing,South Africa,0.4753
+2022,Data entry,Bangladesh,19.3613
+2022,Data entry,Egypt,1.2502
+2022,Data entry,Ghana,0.1012
+2022,Data entry,India,20.9757
+2022,Data entry,Kenya,1.0808
+2022,Data entry,Nigeria,1.0356
+2022,Data entry,Pakistan,15.2184
+2022,Data entry,Philippines,7.7137
+2022,Data entry,South Africa,0.3315
+2022,Creative,Bangladesh,28.2857
+2022,Creative,Egypt,3.8307
+2022,Creative,Ghana,0.0561
+2022,Creative,India,15.2461
+2022,Creative,Kenya,0.122
+2022,Creative,Nigeria,0.5897
+2022,Creative,Pakistan,10.3581
+2022,Creative,Philippines,2.9503
+2022,Creative,South Africa,0.1003
+2022,Professional,Bangladesh,3.8962
+2022,Professional,Egypt,1.3723
+2022,Professional,Ghana,0.0056
+2022,Professional,India,17.588
+2022,Professional,Kenya,0.7574
+2022,Professional,Nigeria,2.8201
+2022,Professional,Pakistan,16.1651
+2022,Professional,Philippines,2.5982
+2022,Professional,South Africa,0.2822
+2022,Sales and marketing,Bangladesh,11.6377
+2022,Sales and marketing,Egypt,0.9593
+2022,Sales and marketing,Ghana,0.0256
+2022,Sales and marketing,India,44.5824
+2022,Sales and marketing,Kenya,0.5277
+2022,Sales and marketing,Nigeria,0.4528
+2022,Sales and marketing,Pakistan,7.796
+2022,Sales and marketing,Philippines,1.873
+2022,Sales and marketing,South Africa,0.2853
+2022,Software,Bangladesh,4.7646
+2022,Software,Egypt,1.7274
+2022,Software,Ghana,0.0209
+2022,Software,India,28.5439
+2022,Software,Kenya,0.3976
+2022,Software,Nigeria,0.4676
+2022,Software,Pakistan,11.6461
+2022,Software,Philippines,0.8629
+2022,Software,South Africa,0.0342
+2022,Writing,Bangladesh,14.7828
+2022,Writing,Egypt,1.3527
+2022,Writing,Ghana,0.0493
+2022,Writing,India,10.4882
+2022,Writing,Kenya,6.6899
+2022,Writing,Nigeria,1.8318
+2022,Writing,Pakistan,22.7628
+2022,Writing,Philippines,1.9058
+2022,Writing,South Africa,0.4611
+2023,Data entry,Bangladesh,28.6836
+2023,Data entry,Egypt,1.6633
+2023,Data entry,Ghana,0.0126
+2023,Data entry,India,18.006
+2023,Data entry,Kenya,1.0743
+2023,Data entry,Nigeria,1.8702
+2023,Data entry,Pakistan,23.5572
+2023,Data entry,Philippines,7.5515
+2023,Data entry,South Africa,0.0402
+2023,Creative,Bangladesh,27.8196
+2023,Creative,Egypt,4.4649
+2023,Creative,Ghana,0.0867
+2023,Creative,India,11.7774
+2023,Creative,Kenya,0.1988
+2023,Creative,Nigeria,0.4314
+2023,Creative,Pakistan,11.1342
+2023,Creative,Philippines,2.4352
+2023,Creative,South Africa,0.1031
+2023,Professional,Bangladesh,5.2554
+2023,Professional,Egypt,1.3871
+2023,Professional,Ghana,0.0366
+2023,Professional,India,16.1328
+2023,Professional,Kenya,1.8206
+2023,Professional,Nigeria,1.8059
+2023,Professional,Pakistan,23.772
+2023,Professional,Philippines,2.7641
+2023,Professional,South Africa,0.7772
+2023,Sales and marketing,Bangladesh,12.2107
+2023,Sales and marketing,Egypt,0.6189
+2023,Sales and marketing,Ghana,0.0153
+2023,Sales and marketing,India,45.3342
+2023,Sales and marketing,Kenya,0.5418
+2023,Sales and marketing,Nigeria,0.65
+2023,Sales and marketing,Pakistan,8.0927
+2023,Sales and marketing,Philippines,1.342
+2023,Sales and marketing,South Africa,0.2704
+2023,Software,Bangladesh,5.687
+2023,Software,Egypt,2.6198
+2023,Software,Ghana,0.0489
+2023,Software,India,30.2884
+2023,Software,Kenya,0.6953
+2023,Software,Nigeria,0.5805
+2023,Software,Pakistan,13.9971
+2023,Software,Philippines,1.1757
+2023,Software,South Africa,0.102
+2023,Writing,Bangladesh,13.5777
+2023,Writing,Egypt,1.8137
+2023,Writing,Ghana,0.0167
+2023,Writing,India,6.7812
+2023,Writing,Kenya,6.855
+2023,Writing,Nigeria,1.5334
+2023,Writing,Pakistan,21.5681
+2023,Writing,Philippines,1.7201
+2023,Writing,South Africa,0.3957
+2024,Data entry,Bangladesh,27.7642
+2024,Data entry,Egypt,1.6173
+2024,Data entry,Ghana,0.014
+2024,Data entry,India,18.2429
+2024,Data entry,Kenya,1.4634
+2024,Data entry,Nigeria,1.8246
+2024,Data entry,Pakistan,24.3979
+2024,Data entry,Philippines,7.0335
+2024,Data entry,South Africa,0.3001
+2024,Creative,Bangladesh,25.3876
+2024,Creative,Egypt,4.6042
+2024,Creative,Ghana,0.0519
+2024,Creative,India,12.3531
+2024,Creative,Kenya,0.144
+2024,Creative,Nigeria,0.406
+2024,Creative,Pakistan,13.1601
+2024,Creative,Philippines,2.0794
+2024,Creative,South Africa,0.1145
+2024,Professional,Bangladesh,5.9742
+2024,Professional,Egypt,0.3142
+2024,Professional,Ghana,0.0222
+2024,Professional,India,13.3108
+2024,Professional,Kenya,1.6849
+2024,Professional,Nigeria,1.2464
+2024,Professional,Pakistan,29.4483
+2024,Professional,Philippines,2.9947
+2024,Professional,South Africa,1.556
+2024,Sales and marketing,Bangladesh,12.5865
+2024,Sales and marketing,Egypt,0.6672
+2024,Sales and marketing,Ghana,0.0647
+2024,Sales and marketing,India,43.3843
+2024,Sales and marketing,Kenya,0.7979
+2024,Sales and marketing,Nigeria,0.4461
+2024,Sales and marketing,Pakistan,10.3529
+2024,Sales and marketing,Philippines,1.2885
+2024,Sales and marketing,South Africa,0.1072
+2024,Software,Bangladesh,6.0734
+2024,Software,Egypt,2.6898
+2024,Software,Ghana,0.046
+2024,Software,India,30.8013
+2024,Software,Kenya,0.7457
+2024,Software,Nigeria,0.597
+2024,Software,Pakistan,16.206
+2024,Software,Philippines,1.1214
+2024,Software,South Africa,0.1335
+2024,Writing,Bangladesh,12.764
+2024,Writing,Egypt,2.4193
+2024,Writing,Ghana,0.0584
+2024,Writing,India,6.0461
+2024,Writing,Kenya,7.1391
+2024,Writing,Nigeria,1.7285
+2024,Writing,Pakistan,20.7536
+2024,Writing,Philippines,0.7549
+2024,Writing,South Africa,0.3826

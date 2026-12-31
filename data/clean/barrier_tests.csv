@@ -1,0 +1,25 @@
+group,test,barrier,countries,change %,low %,high %,clear effect
+All countries,alone,Fixed broadband (double),147,95.03496007845375,58.60894429463319,139.82654838268886,True
+All countries,alone,Firms with power cuts (+10 points),140,-10.851183161505773,-28.10666823482758,10.545878853724755,False
+All countries,alone,PayPal can receive (yes),148,151.64921502789787,-3.6513336084136427,557.2724853998313,False
+All countries,alone,Scam reputation (double),148,14.011990088892778,-22.102017194352463,66.86868408981945,False
+All countries,together,Fixed broadband (double),139,105.9061883066307,69.21817393611565,150.5484924980445,True
+All countries,together,Firms with power cuts (+10 points),139,-11.741699999987887,-27.080836021685815,6.824147369664124,False
+All countries,together,PayPal can receive (yes),139,64.38936052094932,-31.75343525240024,295.9739505194227,False
+All countries,together,Scam reputation (double),139,29.580089375343643,-17.402260214176223,103.28642897567377,False
+Low and middle income,alone,Fixed broadband (double),97,91.82470661992186,50.83683975157691,143.95047078964276,True
+Low and middle income,alone,Firms with power cuts (+10 points),93,-17.395893332195044,-35.343939393083446,5.534398080172642,False
+Low and middle income,alone,PayPal can receive (yes),98,182.6751986035297,6.586987841040015,649.6718832575772,True
+Low and middle income,alone,Scam reputation (double),98,-19.752204649825966,-55.96685412898004,46.24684498868956,False
+Low and middle income,together,Fixed broadband (double),92,95.52518563544785,53.11261835834675,149.68613709094916,True
+Low and middle income,together,Firms with power cuts (+10 points),92,-14.017019982167733,-31.979367295947114,8.688681049366975,False
+Low and middle income,together,PayPal can receive (yes),92,53.05759349896029,-40.00639116291281,290.48537638914235,False
+Low and middle income,together,Scam reputation (double),92,2.7657670055697414,-52.50346450397962,122.3489094089381,False
+All except Nigeria,alone,Fixed broadband (double),146,102.35848973467894,65.29720030201405,147.72929180217474,True
+All except Nigeria,alone,Firms with power cuts (+10 points),139,-11.335555155765164,-28.667638957389595,10.207816825807313,False
+All except Nigeria,alone,PayPal can receive (yes),147,157.6636213292458,-2.3586759581200156,579.9430713170681,False
+All except Nigeria,alone,Scam reputation (double),147,13.137140585647945,-26.43633621818241,73.99911752438288,False
+All except Nigeria,together,Fixed broadband (double),138,112.66257741266497,74.70979335716359,158.85996979769973,True
+All except Nigeria,together,Firms with power cuts (+10 points),138,-13.154993631639854,-27.869961250698573,4.561917086084422,False
+All except Nigeria,together,PayPal can receive (yes),138,76.03806929769057,-26.887468832793605,323.8589657248575,False
+All except Nigeria,together,Scam reputation (double),138,14.406661897993246,-25.64868579711047,76.04106164048221,False

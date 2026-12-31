@@ -1,0 +1,1849 @@
+iso3,iso2,country,region,income,indicator,year,value
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",IT.NET.USER.ZS,2024,16.09499931
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2024,85.86389923
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.USER.ZS,2024,77.4178009
+ASM,AS,"American Samoa","East Asia & Pacific","High income",IT.NET.USER.ZS,1990,0
+AND,AD,"Andorra","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,94.39759827
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,40.70479965
+ATG,AG,"Antigua and Barbuda","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,72.73040009
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,89.66715228
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2024,83.42620684
+ABW,AW,"Aruba","Latin America & Caribbean","High income",IT.NET.USER.ZS,2017,97.17
+AUS,AU,"Australia","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,96.13140106
+AUT,AT,"Austria","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,91.92573373
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2025,90.80000181
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,92.47270203
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2024,100
+BGD,BD,"Bangladesh","South Asia","Lower middle income",IT.NET.USER.ZS,2024,53.42171316
+BRB,BB,"Barbados","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,70.36470032
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2025,95.5295344
+BEL,BE,"Belgium","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,96.46077578
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,80.00582262
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,33.98379898
+BMU,BM,"Bermuda","North America","High income",IT.NET.USER.ZS,2017,98.37
+BTN,BT,"Bhutan","South Asia","Lower middle income",IT.NET.USER.ZS,2024,91.27739716
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",IT.NET.USER.ZS,2024,79.70469666
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2025,90.10842515
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",IT.NET.USER.ZS,2024,57.45950036
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2025,84.92315026
+VGB,VG,"British Virgin Islands","Latin America & Caribbean","High income",IT.NET.USER.ZS,2017,77.7042682927
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,96.29828801
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,79.68352221
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,28.25270081
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,8.595999718
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",IT.NET.USER.ZS,2024,74.73519897
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2024,68.47530365
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,46.25880051
+CAN,CA,"Canada","North America","High income",IT.NET.USER.ZS,2024,94.353302
+CYM,KY,"Cayman Islands","Latin America & Caribbean","High income",IT.NET.USER.ZS,2017,81.0676932508
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,13.78250027
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,12.62689972
+CHL,CL,"Chile","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,95.590243
+CHN,CN,"China","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2025,91.8
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,79.34543299
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,32.51750183
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,19.67350006
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,47.25159836
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",IT.NET.USER.ZS,2025,89.95280918
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,41.43219902
+HRV,HR,"Croatia","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,85.90072913
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,70.47699738
+CUW,CW,"Curacao","Latin America & Caribbean","High income",IT.NET.USER.ZS,2017,68.1272162511
+CYP,CY,"Cyprus","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,89.60099246
+CZE,CZ,"Czechia","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,88.46604907
+DNK,DK,"Denmark","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,99.76915157
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.USER.ZS,2024,65.29889679
+DMA,DM,"Dominica","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,82.04689789
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,91.0022446
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2025,80.07074816
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.USER.ZS,2024,74.64839935
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2025,82.24387
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",IT.NET.USER.ZS,2024,63.29930115
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2020,14.34939957
+EST,EE,"Estonia","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,92.23796204
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,63.40309906
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,21.94129944
+FRO,FO,"Faroe Islands","Europe & Central Asia","High income",IT.NET.USER.ZS,2017,97.5819589384
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2024,74.7052002
+FIN,FI,"Finland","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,94.12793151
+FRA,FR,"France","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,89.58614784
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",IT.NET.USER.ZS,2017,72.7038953133
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",IT.NET.USER.ZS,2024,68.72090149
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,57.1003917
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2024,83.79855689
+DEU,DE,"Germany","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,94.58132765
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,72.17569733
+GIB,GI,"Gibraltar","Europe & Central Asia","High income",IT.NET.USER.ZS,2016,94.4444715818
+GRC,GR,"Greece","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,89.15316116
+GRL,GL,"Greenland","Europe & Central Asia","High income",IT.NET.USER.ZS,2017,69.4824617822
+GRD,GD,"Grenada","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,70.16159821
+GUM,GU,"Guam","East Asia & Pacific","High income",IT.NET.USER.ZS,2017,80.5054655601
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,60.22140121
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,33.30469894
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,29.77739906
+GUY,GY,"Guyana","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,83.00080109
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",IT.NET.USER.ZS,2024,47.8614006
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",IT.NET.USER.ZS,2024,58.62269974
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,95.75536971
+HUN,HU,"Hungary","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,92.80462302
+ISL,IS,"Iceland","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,98.209198
+IND,IN,"India","South Asia","Lower middle income",IT.NET.USER.ZS,2025,70
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2025,77.63236222
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.USER.ZS,2024,85.3404007
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.USER.ZS,2024,81.47450256
+IRL,IE,"Ireland","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,97.18769836
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2024,88.18242225
+ITA,IT,"Italy","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,90.31610826
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,90.10870361
+JPN,JP,"Japan","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,85.54153081
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.USER.ZS,2024,95.62244985
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2024,93.39167254
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,34.97622513
+KIR,KI,"Kiribati","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2024,89.44029999
+PRK,KP,"Korea, Dem. People's Rep.","East Asia & Pacific","Low income",IT.NET.USER.ZS,2004,0
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",IT.NET.USER.ZS,2025,96.09182149
+XKX,XK,"Kosovo","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2018,89.4430319735
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2025,100
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",IT.NET.USER.ZS,2024,92.0286026
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2024,65.59269714
+LVA,LV,"Latvia","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,94.42774547
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.USER.ZS,2024,80.63400269
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,51.79660034
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,32.23360062
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.USER.ZS,2024,81.95449829
+LIE,LI,"Liechtenstein","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,98.2641983
+LTU,LT,"Lithuania","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,89.16116293
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,99.12902211
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,89.82640076
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,18.67790031
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,18.96159935
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2025,98.28006046
+MDV,MV,"Maldives","South Asia","Upper middle income",IT.NET.USER.ZS,2024,85.23999786
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,36.80149841
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2024,93.86029816
+MHL,MH,"Marshall Islands","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2024,65.915802
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,45.77939987
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",IT.NET.USER.ZS,2024,73.30793533
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,83.12233799
+FSM,FM,"Micronesia, Fed. Sts.","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2024,39.52360153
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2024,77.3687973
+MCO,MC,"Monaco","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,99.04489899
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2024,85.12349701
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2025,94.10788648
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.USER.ZS,2024,91.18130964
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,20.52729988
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2020,45.4477005
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,64.87460327
+NRU,NR,"Naoero","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,83.01170349
+NPL,NP,"Nepal","South Asia","Lower middle income",IT.NET.USER.ZS,2024,46.32189941
+NLD,NL,"Netherlands","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,97.00679779
+NCL,NC,"New Caledonia","East Asia & Pacific","High income",IT.NET.USER.ZS,2017,82.0058408035
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,93.51930237
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",IT.NET.USER.ZS,2024,61.39550018
+NER,NE,"Niger","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2025,39.46909388
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,41.21139908
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2025,93.1
+MNP,MP,"Northern Mariana Islands","East Asia & Pacific","High income",IT.NET.USER.ZS,1990,0
+NOR,NO,"Norway","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,99
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2024,95.25174678
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.USER.ZS,2024,57.25275059
+PLW,PW,"Palau","East Asia & Pacific","High income",IT.NET.USER.ZS,2024,83.92549896
+PAN,PA,"Panama","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,72.77149963
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2024,18.81159973
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2025,85.35536962
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,81.95705992
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2024,67.26300914
+POL,PL,"Poland","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,89.65309231
+PRT,PT,"Portugal","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,89.45162427
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",IT.NET.USER.ZS,2022,87.29178106
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2024,98.08540344
+ROU,RO,"Romania","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,93.15054174
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,95.56605136
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,31.70330048
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2014,21.20000076
+SMR,SM,"San Marino","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,97.35220337
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,59.11759949
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2024,100
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,62.25700961
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2025,90.04391844
+SYC,SC,"Seychelles","Sub-Saharan Africa","High income",IT.NET.USER.ZS,2024,87.81800079
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,25.10499954
+SGP,SG,"Singapore","East Asia & Pacific","High income",IT.NET.USER.ZS,2025,97.36776388
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,89.82507032
+SVN,SI,"Slovenia","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,91.56706052
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2024,29.04070091
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,27.94020081
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",IT.NET.USER.ZS,2024,78.35759735
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2019,6.671000004
+ESP,ES,"Spain","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,96.30618568
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",IT.NET.USER.ZS,2024,49.9
+KNA,KN,"St. Kitts and Nevis","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,76.88400269
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,68.20500183
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2024,76.19010162
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2017,18.60000038
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",IT.NET.USER.ZS,2023,87.4
+SWE,SE,"Sweden","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,95.76629783
+CHE,CH,"Switzerland","Europe & Central Asia","High income",IT.NET.USER.ZS,2025,97.32103855
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",IT.NET.USER.ZS,2018,33.77000046
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",IT.NET.USER.ZS,2024,55.79339981
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,31.16209984
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2025,92.2589385
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2021,35.04199982
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,39.48320007
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2024,67.4417038
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,82.15989685
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.USER.ZS,2025,77.7
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2025,89.77024003
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2016,17.99029922
+TCA,TC,"Turks and Caicos Islands","Latin America & Caribbean","High income",IT.NET.USER.ZS,1990,0
+TUV,TV,"Tuvalu","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2017,35.20000076
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",IT.NET.USER.ZS,2024,8.949831061
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",IT.NET.USER.ZS,2024,82.47489929
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.USER.ZS,2025,100
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",IT.NET.USER.ZS,2024,95.4720993
+USA,US,"United States","North America","High income",IT.NET.USER.ZS,2024,94.69380188
+URY,UY,"Uruguay","Latin America & Caribbean","High income",IT.NET.USER.ZS,2024,91.99109007
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",IT.NET.USER.ZS,2024,89.50550079
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",IT.NET.USER.ZS,2015,22.35140038
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",IT.NET.USER.ZS,2024,76.67890167
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",IT.NET.USER.ZS,2025,87.12
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",IT.NET.USER.ZS,2017,64.377494298
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.USER.ZS,2023,86.63765334
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",IT.NET.USER.ZS,2019,17.49099922
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2025,29.7
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",IT.NET.USER.ZS,2024,41.64279938
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",IT.NET.BBND.P2,2023,0.0800873028793967
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,26.4507264637157
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.BBND.P2,2025,14.5124227284517
+AND,AD,"Andorra","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,53.2471292096883
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,0.377888966760509
+ATG,AG,"Antigua and Barbuda","Latin America & Caribbean","High income",IT.NET.BBND.P2,2022,10.6818181818182
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,28.332958717184
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,21.1689611548707
+ABW,AW,"Aruba","Latin America & Caribbean","High income",IT.NET.BBND.P2,2022,17.4862221892338
+AUS,AU,"Australia","East Asia & Pacific","High income",IT.NET.BBND.P2,2025,37.985430873389
+AUT,AT,"Austria","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,30.3632362012971
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,22.1361466699455
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",IT.NET.BBND.P2,2024,25.2679530406222
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2025,11.441266889466
+BGD,BD,"Bangladesh","South Asia","Lower middle income",IT.NET.BBND.P2,2025,8.32397867071465
+BRB,BB,"Barbados","Latin America & Caribbean","High income",IT.NET.BBND.P2,2022,37.4843261853654
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,38.0383642176699
+BEL,BE,"Belgium","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,44.6836924420358
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2022,9.75385677359442
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,0.713593340560506
+BMU,BM,"Bermuda","North America","High income",IT.NET.BBND.P2,2024,51.3026796212637
+BTN,BT,"Bhutan","South Asia","Lower middle income",IT.NET.BBND.P2,2024,2.92069476099271
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",IT.NET.BBND.P2,2024,12.0711429622144
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,30.2843703773293
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",IT.NET.BBND.P2,2025,8.20909386828574
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,25.4707351293736
+VGB,VG,"British Virgin Islands","Latin America & Caribbean","High income",IT.NET.BBND.P2,2024,24.9119606799929
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",IT.NET.BBND.P2,2025,22.1497651877425
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,41.2819306104942
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,1.23401529746313
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.0452188925881391
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",IT.NET.BBND.P2,2025,9.36024394776665
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2025,4.70241397598899
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2022,2.12862474053
+CAN,CA,"Canada","North America","High income",IT.NET.BBND.P2,2025,44.1677781661861
+CYM,KY,"Cayman Islands","Latin America & Caribbean","High income",IT.NET.BBND.P2,2022,56.3604363676998
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2022,0.0160846160651183
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2024,0
+CHL,CL,"Chile","Latin America & Caribbean","High income",IT.NET.BBND.P2,2025,24.1509621312189
+CHN,CN,"China","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2025,48.7833772670514
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,19.1689027187042
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2023,0.387941019794517
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.0644264882858678
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2023,1.26798412068152
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",IT.NET.BBND.P2,2025,25.7821830213761
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,2.31332073655825
+HRV,HR,"Croatia","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,30.7944056380192
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,3.29833870688877
+CUW,CW,"Curacao","Latin America & Caribbean","High income",IT.NET.BBND.P2,2023,31.5126707545287
+CYP,CY,"Cyprus","Europe & Central Asia","High income",IT.NET.BBND.P2,2024,37.5627069536423
+CZE,CZ,"Czechia","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,40.232009100747
+DNK,DK,"Denmark","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,40.1401114567629
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.BBND.P2,2023,1.47205761945073
+DMA,DM,"Dominica","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2022,20.86014425523
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,11.541968668512
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,18.6221725919053
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.BBND.P2,2025,12.5121568910057
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,13.2416872633631
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",IT.NET.BBND.P2,2022,0.10069058437688
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2022,0.165393390775688
+EST,EE,"Estonia","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,35.6308286069666
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,2.84275904452727
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.639059491318988
+FRO,FO,"Faroe Islands","Europe & Central Asia","High income",IT.NET.BBND.P2,2022,34.5873988631945
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2024,1.80009560888215
+FIN,FI,"Finland","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,37.8601358732523
+FRA,FR,"France","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,49.4457651253539
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",IT.NET.BBND.P2,2023,35.5533975056738
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",IT.NET.BBND.P2,2024,4.6941021334787
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2024,0.518552979215852
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,31.7618727754513
+DEU,DE,"Germany","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,46.1265684270873
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,0.811777868937361
+GIB,GI,"Gibraltar","Europe & Central Asia","High income",IT.NET.BBND.P2,2022,60.9747666781887
+GRC,GR,"Greece","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,44.5891494020833
+GRL,GL,"Greenland","Europe & Central Asia","High income",IT.NET.BBND.P2,2022,31.9842829076621
+GRD,GD,"Grenada","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2022,29.767433903843
+GUM,GU,"Guam","East Asia & Pacific","High income",IT.NET.BBND.P2,2022,1.8392057149776
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,5.68538508994144
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2022,0.00627528568380372
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.401731039801912
+GUY,GY,"Guyana","Latin America & Caribbean","High income",IT.NET.BBND.P2,2022,12.9356394612219
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",IT.NET.BBND.P2,2022,0.306790757611135
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",IT.NET.BBND.P2,2025,5.07276584725396
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",IT.NET.BBND.P2,2025,41.4310777769184
+HUN,HU,"Hungary","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,38.260020699134
+ISL,IS,"Iceland","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,38.6111292452782
+IND,IN,"India","South Asia","Lower middle income",IT.NET.BBND.P2,2025,4.10469172023161
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2025,6.71925554738955
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.BBND.P2,2024,12.0603874696566
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.BBND.P2,2025,16.4580064122296
+IRL,IE,"Ireland","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,33.252864193349
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2025,31.2018233130167
+ITA,IT,"Italy","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,32.7713180850319
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,15.9679839496777
+JPN,JP,"Japan","East Asia & Pacific","High income",IT.NET.BBND.P2,2023,38.6312383711285
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.BBND.P2,2025,7.19130912713168
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,15.9508838954825
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,4.2133129881926
+KIR,KI,"Kiribati","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2024,0.0349395619917037
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",IT.NET.BBND.P2,2025,48.8392916883221
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2025,0.853906365957711
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",IT.NET.BBND.P2,2025,8.09305343881879
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2023,2.72021122524182
+LVA,LV,"Latvia","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,25.987734946662
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.BBND.P2,2022,7.29166684799988
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2024,0.379434958926989
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.0217580732571818
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",IT.NET.BBND.P2,2025,17.9036958231185
+LIE,LI,"Liechtenstein","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,50.5058811802232
+LTU,LT,"Lithuania","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,27.9008417946224
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,41.057795321646
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",IT.NET.BBND.P2,2025,30.257601380596
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2023,0.124487385085979
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.10551347399996
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2025,14.0075120689575
+MDV,MV,"Maldives","South Asia","Upper middle income",IT.NET.BBND.P2,2025,20.3127949916552
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2022,0.774220028570636
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2025,44.8334723737406
+MHL,MH,"Marshall Islands","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2022,2.35047533498016
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,1.54355591135762
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",IT.NET.BBND.P2,2025,28.0695114643454
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,22.2072000175828
+FSM,FM,"Micronesia, Fed. Sts.","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2022,5.81818506163369
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,32.1147182376057
+MCO,MC,"Monaco","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,56.9729532354398
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2025,17.3325467004065
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,33.2410874165717
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.BBND.P2,2025,7.77842078105642
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.137029848152147
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2025,2.86927330375385
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,3.11269729592707
+NRU,NR,"Naoero","East Asia & Pacific","High income",IT.NET.BBND.P2,2022,9.95678332344717
+NPL,NP,"Nepal","South Asia","Lower middle income",IT.NET.BBND.P2,2025,11.4893593171585
+NLD,NL,"Netherlands","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,42.6724436535837
+NCL,NC,"New Caledonia","East Asia & Pacific","High income",IT.NET.BBND.P2,2022,19.372882005273
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",IT.NET.BBND.P2,2025,38.3077054604439
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",IT.NET.BBND.P2,2025,7.0863483164186
+NER,NE,"Niger","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2024,0.111273829357144
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,0.190997868198845
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,30.3424154161091
+NOR,NO,"Norway","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,46.7538112181048
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2024,11.0647690464367
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.BBND.P2,2025,1.67553070796448
+PLW,PW,"Palau","East Asia & Pacific","High income",IT.NET.BBND.P2,2023,7.33344615558188
+PAN,PA,"Panama","Latin America & Caribbean","High income",IT.NET.BBND.P2,2025,17.1423452410302
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2024,0.232591077844073
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,14.1591894457754
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,12.5261213017507
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2025,8.06231092816679
+POL,PL,"Poland","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,26.5932852677086
+PRT,PT,"Portugal","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,46.2596887349529
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",IT.NET.BBND.P2,2025,27.6921165311661
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2025,12.073504543968
+ROU,RO,"Romania","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,37.116526034381
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,26.8338864995979
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.591797528796944
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2022,0.87753935919651
+SMR,SM,"San Marino","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,38.4367925652329
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,3.78932296652709
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2025,44.2628010704521
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2024,4.03828584004829
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2024,33.3746847922717
+SYC,SC,"Seychelles","Sub-Saharan Africa","High income",IT.NET.BBND.P2,2025,33.2047989516414
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2021,0.00227311979020093
+SGP,SG,"Singapore","East Asia & Pacific","High income",IT.NET.BBND.P2,2025,27.4496444236256
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,36.7292732024677
+SVN,SI,"Slovenia","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,34.7435987061375
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2022,0.107033208461257
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.67528752226117
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",IT.NET.BBND.P2,2025,5.43378328915827
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.00164085223239587
+ESP,ES,"Spain","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,41.0049430404595
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",IT.NET.BBND.P2,2025,9.64214852943265
+KNA,KN,"St. Kitts and Nevis","Latin America & Caribbean","High income",IT.NET.BBND.P2,2022,46.7447387013209
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2022,13.571912004072
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,31.5930106881229
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2022,0.0604394040047428
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",IT.NET.BBND.P2,2025,27.5352035633351
+SWE,SE,"Sweden","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,40.2763142917655
+CHE,CH,"Switzerland","Europe & Central Asia","High income",IT.NET.BBND.P2,2025,46.6901413084072
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",IT.NET.BBND.P2,2025,7.26065572599551
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",IT.NET.BBND.P2,2023,0.983936262867068
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,0.588085495868538
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2025,14.5732071562326
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2025,0.0472324265412399
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,1.81484310256192
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2022,8.17387330781973
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",IT.NET.BBND.P2,2025,27.8306990348442
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.BBND.P2,2025,15.9827212423654
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,23.9238491012178
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2022,5.21710831232306
+TUV,TV,"Tuvalu","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2022,4.52361889511609
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",IT.NET.BBND.P2,2025,0.314000842348726
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",IT.NET.BBND.P2,2025,22.3131423279974
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",IT.NET.BBND.P2,2025,43.071144015512
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",IT.NET.BBND.P2,2024,42.164828377346
+USA,US,"United States","North America","High income",IT.NET.BBND.P2,2025,39.1063809406107
+URY,UY,"Uruguay","Latin America & Caribbean","High income",IT.NET.BBND.P2,2025,34.3597401001214
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",IT.NET.BBND.P2,2025,36.8663136916778
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",IT.NET.BBND.P2,2024,1.15566375920214
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",IT.NET.BBND.P2,2025,14.9748275548643
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",IT.NET.BBND.P2,2025,24.3619240660841
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",IT.NET.BBND.P2,2022,10.0662374143133
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",IT.NET.BBND.P2,2025,8.19330749139968
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",IT.NET.BBND.P2,2022,1.27124133725573
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,0.682307473338579
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",IT.NET.BBND.P2,2025,2.29573893141885
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",SE.TER.ENRR,2020,10.85435962677
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2024,84.1496200561523
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SE.TER.ENRR,2025,50.8532485961914
+ASM,AS,"American Samoa","East Asia & Pacific","High income",SE.TER.ENRR,1989,19.6201190948486
+AND,AD,"Andorra","Europe & Central Asia","High income",SE.TER.ENRR,2025,75.8498077392578
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2024,9.95491027832031
+ATG,AG,"Antigua and Barbuda","Latin America & Caribbean","High income",SE.TER.ENRR,2012,25.11562719
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2024,109.03588104248
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,57.2901191711426
+ABW,AW,"Aruba","Latin America & Caribbean","High income",SE.TER.ENRR,2024,14.06554186
+AUS,AU,"Australia","East Asia & Pacific","High income",SE.TER.ENRR,2024,108.421989440918
+AUT,AT,"Austria","Europe & Central Asia","High income",SE.TER.ENRR,2024,92.6126708984375
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,41.5302505493164
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",SE.TER.ENRR,1995,14.8425798416138
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2025,54.0506706237793
+BGD,BD,"Bangladesh","South Asia","Lower middle income",SE.TER.ENRR,2025,23.03589844
+BRB,BB,"Barbados","Latin America & Caribbean","High income",SE.TER.ENRR,2024,53.5815696716309
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2019,81.2920227050781
+BEL,BE,"Belgium","Europe & Central Asia","High income",SE.TER.ENRR,2024,81.1448974609375
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2025,26.5145092010498
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2022,10.2350101470947
+BMU,BM,"Bermuda","North America","High income",SE.TER.ENRR,2023,17.3357105255127
+BTN,BT,"Bhutan","South Asia","Lower middle income",SE.TER.ENRR,2024,13.01125952
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,49.0242691040039
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",SE.TER.ENRR,2024,21.40879085
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2024,69.7317733764648
+VGB,VG,"British Virgin Islands","Latin America & Caribbean","High income",SE.TER.ENRR,2025,27.4501991271973
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",SE.TER.ENRR,2025,33.22506197
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",SE.TER.ENRR,2024,69.5460433959961
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",SE.TER.ENRR,2025,8.42560005187988
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",SE.TER.ENRR,2024,6.75870990753174
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",SE.TER.ENRR,2018,24.2905998229981
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",SE.TER.ENRR,2025,21.06227034
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2024,16.6614303588867
+CAN,CA,"Canada","North America","High income",SE.TER.ENRR,2024,76.5515594482422
+CYM,KY,"Cayman Islands","Latin America & Caribbean","High income",SE.TER.ENRR,2023,41.0559723
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",SE.TER.ENRR,2012,2.77519989013672
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",SE.TER.ENRR,2020,4.39665985107422
+CHL,CL,"Chile","Latin America & Caribbean","High income",SE.TER.ENRR,2024,108.318626403809
+CHN,CN,"China","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,75.8146591186523
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2024,57.6813201904297
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2017,18.81902815
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",SE.TER.ENRR,2020,6.37987995147705
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2023,10.3812103271484
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",SE.TER.ENRR,2023,31.4717502593994
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2025,11.808349609375
+HRV,HR,"Croatia","Europe & Central Asia","High income",SE.TER.ENRR,2024,79.6288833618164
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2024,43.1040687561035
+CUW,CW,"Curacao","Latin America & Caribbean","High income",SE.TER.ENRR,2022,15.90087765
+CYP,CY,"Cyprus","Europe & Central Asia","High income",SE.TER.ENRR,2024,118.988296508789
+CZE,CZ,"Czechia","Europe & Central Asia","High income",SE.TER.ENRR,2024,65.3591384887695
+DNK,DK,"Denmark","Europe & Central Asia","High income",SE.TER.ENRR,2024,78.9604110717773
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SE.TER.ENRR,2011,5.16012001037598
+DMA,DM,"Dominica","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,1993,6.9480299949646
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2025,57.8655014038086
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2023,70.816276550293
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SE.TER.ENRR,2025,41.8330001831055
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2024,33.8112983703613
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",SE.TER.ENRR,2019,5.147529491
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",SE.TER.ENRR,2016,3.20262002944946
+EST,EE,"Estonia","Europe & Central Asia","High income",SE.TER.ENRR,2024,65.6692276000977
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2013,6.43546009063721
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",SE.TER.ENRR,2018,10.10403045
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2024,75.00897523
+FIN,FI,"Finland","Europe & Central Asia","High income",SE.TER.ENRR,2024,110.304496765137
+FRA,FR,"France","Europe & Central Asia","High income",SE.TER.ENRR,2024,71.7746124267578
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",SE.TER.ENRR,1992,1.45677995681763
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",SE.TER.ENRR,2021,14.70478964
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",SE.TER.ENRR,2024,13.4765901565552
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,90.956413269043
+DEU,DE,"Germany","Europe & Central Asia","High income",SE.TER.ENRR,2024,76.7096862792969
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2024,21.330810546875
+GRC,GR,"Greece","Europe & Central Asia","High income",SE.TER.ENRR,2024,165.364883422852
+GRD,GD,"Grenada","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2025,99.08158397
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2023,28.7261905670166
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2021,6.656792274
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",SE.TER.ENRR,2006,2.62031006813049
+GUY,GY,"Guyana","Latin America & Caribbean","High income",SE.TER.ENRR,2024,26.43157925
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",SE.TER.ENRR,1986,1.05140995979309
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",SE.TER.ENRR,2025,24.9688892364502
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",SE.TER.ENRR,2025,118.676712036133
+HUN,HU,"Hungary","Europe & Central Asia","High income",SE.TER.ENRR,2024,61.401969909668
+ISL,IS,"Iceland","Europe & Central Asia","High income",SE.TER.ENRR,2024,83.1866226196289
+IND,IN,"India","South Asia","Lower middle income",SE.TER.ENRR,2025,34.44406608
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,48.46381319
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SE.TER.ENRR,2022,58.6838607788086
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SE.TER.ENRR,2005,15.5580997467041
+IRL,IE,"Ireland","Europe & Central Asia","High income",SE.TER.ENRR,2022,77.5933380126953
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2024,54.3849296569824
+ITA,IT,"Italy","Europe & Central Asia","High income",SE.TER.ENRR,2024,78.4600372314453
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2015,26.2334098815918
+JPN,JP,"Japan","East Asia & Pacific","High income",SE.TER.ENRR,2024,65.2245864868164
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SE.TER.ENRR,2024,35.918399810791
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,49.33571089
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2024,10.41859625
+KIR,KI,"Kiribati","East Asia & Pacific","Lower middle income",SE.TER.ENRR,2025,7.953172907
+PRK,KP,"Korea, Dem. People's Rep.","East Asia & Pacific","Low income",SE.TER.ENRR,2018,26.7206192016602
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",SE.TER.ENRR,2024,111.853302001953
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2021,51.8967208862305
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",SE.TER.ENRR,2025,53.87617476
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",SE.TER.ENRR,2023,14.8841695785522
+LVA,LV,"Latvia","Europe & Central Asia","High income",SE.TER.ENRR,2024,83.1446228027344
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SE.TER.ENRR,2023,54.4012603759766
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2020,10.9827044
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",SE.TER.ENRR,2012,10.83852006
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SE.TER.ENRR,2003,58.543701171875
+LIE,LI,"Liechtenstein","Europe & Central Asia","High income",SE.TER.ENRR,2021,46.0189590454102
+LTU,LT,"Lithuania","Europe & Central Asia","High income",SE.TER.ENRR,2024,75.6177368164062
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",SE.TER.ENRR,2024,22.4103698730469
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",SE.TER.ENRR,2025,154.995040893555
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",SE.TER.ENRR,2025,6.64729269
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",SE.TER.ENRR,2022,2.708136845
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,43.90186531
+MDV,MV,"Maldives","South Asia","Upper middle income",SE.TER.ENRR,2025,68.16625582
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",SE.TER.ENRR,2019,4.591672899
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2023,80.5250091552734
+MHL,MH,"Marshall Islands","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,40.50441362
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2020,5.97194004058838
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",SE.TER.ENRR,2025,49.4221687316895
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2024,48.203441619873
+FSM,FM,"Micronesia, Fed. Sts.","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2000,13.3582201004028
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2024,69.01425559
+MCO,MC,"Monaco","Europe & Central Asia","High income",SE.TER.ENRR,2025,95.3191528320312
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,70.448651
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2023,55.1743011474609
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SE.TER.ENRR,2024,48.1839599609375
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",SE.TER.ENRR,2019,7.319125326
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",SE.TER.ENRR,2018,20.3723297119141
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2025,37.42137639
+NPL,NP,"Nepal","South Asia","Lower middle income",SE.TER.ENRR,2024,21.29155963
+NLD,NL,"Netherlands","Europe & Central Asia","High income",SE.TER.ENRR,2024,85.537239074707
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",SE.TER.ENRR,2024,77.2406463623047
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",SE.TER.ENRR,2023,30.3635101318359
+NER,NE,"Niger","Sub-Saharan Africa","Low income",SE.TER.ENRR,2020,4.593422199
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2018,11.34335007
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2023,55.0082015991211
+NOR,NO,"Norway","Europe & Central Asia","High income",SE.TER.ENRR,2024,95.4987564086914
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2025,42.0442314147949
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SE.TER.ENRR,2025,10.25401964
+PLW,PW,"Palau","East Asia & Pacific","High income",SE.TER.ENRR,2025,67.35611511
+PAN,PA,"Panama","Latin America & Caribbean","High income",SE.TER.ENRR,2024,53.9066886901855
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",SE.TER.ENRR,1999,1.94981002807617
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2010,37.6179313659668
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2024,83.2149810791016
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,51.07188345
+POL,PL,"Poland","Europe & Central Asia","High income",SE.TER.ENRR,2024,80.9149627685547
+PRT,PT,"Portugal","Europe & Central Asia","High income",SE.TER.ENRR,2024,78.3983764648438
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",SE.TER.ENRR,2023,77.92635754
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2025,39.6547088623047
+ROU,RO,"Romania","Europe & Central Asia","High income",SE.TER.ENRR,2024,54.3296318054199
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",SE.TER.ENRR,2025,106.099128723145
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",SE.TER.ENRR,2025,11.0595903396606
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,16.24550645
+SMR,SM,"San Marino","Europe & Central Asia","High income",SE.TER.ENRR,2025,52.9768486022949
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2025,7.62992000579834
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2025,84.6034088134766
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2025,13.3260002136231
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,71.5393295288086
+SYC,SC,"Seychelles","Sub-Saharan Africa","High income",SE.TER.ENRR,2025,18.8150405883789
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",SE.TER.ENRR,2025,8.560818474
+SGP,SG,"Singapore","East Asia & Pacific","High income",SE.TER.ENRR,2024,96.5598602294922
+SXM,SX,"Sint Maarten (Dutch part)","Latin America & Caribbean","High income",SE.TER.ENRR,2023,7.65284013748169
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",SE.TER.ENRR,2024,54.4743194580078
+SVN,SI,"Slovenia","Europe & Central Asia","High income",SE.TER.ENRR,2024,79.5258865356445
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",SE.TER.ENRR,1987,2.41033005714417
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",SE.TER.ENRR,2024,24.1975002288818
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",SE.TER.ENRR,2018,1.047875875
+ESP,ES,"Spain","Europe & Central Asia","High income",SE.TER.ENRR,2024,93.7689666748047
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",SE.TER.ENRR,2023,26.41199389
+KNA,KN,"St. Kitts and Nevis","Latin America & Caribbean","High income",SE.TER.ENRR,2015,93.92236328125
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2025,30.50119332
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2025,32.21447874
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",SE.TER.ENRR,2015,15.8645696640015
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",SE.TER.ENRR,2023,4.937850878
+SWE,SE,"Sweden","Europe & Central Asia","High income",SE.TER.ENRR,2024,83.9988098144531
+CHE,CH,"Switzerland","Europe & Central Asia","High income",SE.TER.ENRR,2024,73.5430526733398
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",SE.TER.ENRR,2016,43.7606582641602
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",SE.TER.ENRR,2024,35.63984187
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2024,4.01880979537964
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,49.91521506
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",SE.TER.ENRR,2023,30.96111082
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2020,14.9029903411865
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,23.39937626
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",SE.TER.ENRR,2025,22.24079555
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SE.TER.ENRR,2025,40.1692085266113
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2024,112.741340637207
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,20.8081092834473
+TCA,TC,"Turks and Caicos Islands","Latin America & Caribbean","High income",SE.TER.ENRR,2025,19.54474097
+TUV,TV,"Tuvalu","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2023,19.35096154
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",SE.TER.ENRR,2024,5.81974983215332
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",SE.TER.ENRR,2025,71.376838684082
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",SE.TER.ENRR,2025,64.8974380493164
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",SE.TER.ENRR,2024,78.4105377197266
+USA,US,"United States","North America","High income",SE.TER.ENRR,2024,84.660041809082
+URY,UY,"Uruguay","Latin America & Caribbean","High income",SE.TER.ENRR,2024,81.8890609741211
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",SE.TER.ENRR,2025,60.15939509
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",SE.TER.ENRR,2004,4.87792015075684
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",SE.TER.ENRR,2009,78.2699203491211
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",SE.TER.ENRR,2025,52.44406797
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",SE.TER.ENRR,1993,33.5513496398926
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SE.TER.ENRR,2024,43.912109375
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",SE.TER.ENRR,2011,8.80690002441406
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2024,11.4784698486328
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",SE.TER.ENRR,2025,9.435569856
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",NY.GDP.PCAP.PP.KD,2024,1964.45228895456
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,22660.9070514691
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",NY.GDP.PCAP.PP.KD,2025,15882.7138835787
+AND,AD,"Andorra","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,67993.052417888
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,8760.19081965738
+ATG,AG,"Antigua and Barbuda","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,29768.0107250606
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,27871.9171410859
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,21134.4302996212
+ABW,AW,"Aruba","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,46398.2457640713
+AUS,AU,"Australia","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,60443.8341209415
+AUT,AT,"Austria","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,64397.0095194358
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,22321.5710143202
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,39411.6549955071
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,60560.1177177681
+BGD,BD,"Bangladesh","South Asia","Lower middle income",NY.GDP.PCAP.PP.KD,2025,8676.75576225083
+BRB,BB,"Barbados","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,22137.3291495281
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,29676.9934178625
+BEL,BE,"Belgium","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,63607.6229932045
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,12689.3815782639
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,4858.89623621135
+BMU,BM,"Bermuda","North America","High income",NY.GDP.PCAP.PP.KD,2025,105050.694512775
+BTN,BT,"Bhutan","South Asia","Lower middle income",NY.GDP.PCAP.PP.KD,2025,16877.9223586134
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",NY.GDP.PCAP.PP.KD,2025,11000.5345220728
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,21240.541169091
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",NY.GDP.PCAP.PP.KD,2025,17687.2042426776
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,20024.6968256903
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,79231.8238869274
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,35149.4475516724
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,2624.82858270803
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1066.72711285383
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",NY.GDP.PCAP.PP.KD,2025,10395.7415044012
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,7300.08078250484
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,4958.64887945315
+CAN,CA,"Canada","North America","High income",NY.GDP.PCAP.PP.KD,2025,58052.6818549832
+CYM,KY,"Cayman Islands","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,82078.4607008217
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1746.92068217655
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,2469.41305487526
+CHL,CL,"Chile","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,30863.4223155169
+CHN,CN,"China","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,25066.5215296333
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,18765.4527374388
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,3620.30359175309
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1639.81347299687
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,6194.08981287757
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,28443.4127676388
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,7014.84577693063
+HRV,HR,"Croatia","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,44657.733349704
+CUW,CW,"Curacao","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,30081.7918306766
+CYP,CY,"Cyprus","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,57402.859375
+CZE,CZ,"Czechia","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,49175.9855078134
+DNK,DK,"Denmark","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,73746.4685116841
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",NY.GDP.PCAP.PP.KD,2025,7111.06097914509
+DMA,DM,"Dominica","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,19535.9489560169
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,24543.3421843415
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,14319.2406558299
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",NY.GDP.PCAP.PP.KD,2025,17265.1488604884
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,12050.0282535153
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",NY.GDP.PCAP.PP.KD,2025,13786.3932934089
+EST,EE,"Estonia","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,42746.1834724647
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,10769.1498150269
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,3094.86811877269
+FRO,FO,"Faroe Islands","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,73267.0037220175
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,13917.9194974934
+FIN,FI,"Finland","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,56409.6130252936
+FRA,FR,"France","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,55158.7638254861
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",NY.GDP.PCAP.PP.KD,2025,19127.1895367463
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,3174.2671609325
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,25364.482503128
+DEU,DE,"Germany","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,63578.9181943541
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,7357.83332906696
+GRC,GR,"Greece","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,38382.7389609725
+GRL,GL,"Greenland","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2023,71037.5372239623
+GRD,GD,"Grenada","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,18621.4316091057
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,12986.5241144632
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,6653.91259415745
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,2804.74300149719
+GUY,GY,"Guyana","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,83640.1221317109
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",NY.GDP.PCAP.PP.KD,2025,2677.89385325549
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",NY.GDP.PCAP.PP.KD,2025,6726.16685066657
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,68810.5974656566
+HUN,HU,"Hungary","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,41161.8792471753
+ISL,IS,"Iceland","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,68401.3848080044
+IND,IN,"India","South Asia","Lower middle income",NY.GDP.PCAP.PP.KD,2025,10105.155260538
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,15091.0088604652
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",NY.GDP.PCAP.PP.KD,2025,17163.8886591551
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",NY.GDP.PCAP.PP.KD,2025,10986.5229249579
+IRL,IE,"Ireland","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,127460.442672237
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,48456.4207982071
+ITA,IT,"Italy","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,53745.3368668561
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,11371.353267867
+JPN,JP,"Japan","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,48283.3723959465
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",NY.GDP.PCAP.PP.KD,2025,10794.2402687732
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,37850.5791042299
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5995.40177895632
+KIR,KI,"Kiribati","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,3336.33659244051
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,55962.0857026772
+XKX,XK,"Kosovo","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,16417.5187994153
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,48253.9638851321
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",NY.GDP.PCAP.PP.KD,2025,7878.44913644843
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,8897.41966547857
+LVA,LV,"Latvia","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,38910.9297506989
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",NY.GDP.PCAP.PP.KD,2025,10241.4177951089
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,2771.2493516535
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1693.43846411228
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",NY.GDP.PCAP.PP.KD,2025,14737.9132355486
+LTU,LT,"Lithuania","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,49329.2180102502
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,127514.153211434
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,116087.601704492
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1668.4770824349
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1632.17928594642
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,35488.1319015696
+MDV,MV,"Maldives","South Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,24471.4176666848
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,2993.20120173785
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,62353.6421364883
+MHL,MH,"Marshall Islands","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,7576.88910652564
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,6506.21297833427
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",NY.GDP.PCAP.PP.KD,2025,30967.5810062123
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,21924.8174171948
+FSM,FM,"Micronesia, Fed. Sts.","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,3997.14571976837
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,16967.9994440048
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,17753.3481506729
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,29060.2221067019
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",NY.GDP.PCAP.PP.KD,2025,9583.9501953125
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1456.05983170039
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5137.1004882558
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,10242.2840455228
+NRU,NR,"Naoero","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,12134.8920885012
+NPL,NP,"Nepal","South Asia","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5276.92387725538
+NLD,NL,"Netherlands","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,71223.1243980853
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,48232.6651994695
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",NY.GDP.PCAP.PP.KD,2025,7933.47479400771
+NER,NE,"Niger","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1858.54780271153
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,8145.14808387473
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,26534.1503321859
+NOR,NO,"Norway","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,95173.4308224365
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,36102.7115861291
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5620.67898133564
+PLW,PW,"Palau","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,19635.6266158421
+PAN,PA,"Panama","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,37525.3143748871
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,4480.55394740582
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,17245.8458423118
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,16079.1247394844
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,10747.545389249
+POL,PL,"Poland","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,47167.4857733097
+PRT,PT,"Portugal","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,40532.494268171
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,44603.218055883
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,113981.076589909
+ROU,RO,"Romania","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,41072.3660092796
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,42357.98828125
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,3558.68003753808
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,7963.42749052156
+SMR,SM,"San Marino","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2023,70951.791969072
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5459.21311766335
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,63106.6383127926
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5284.7755000206
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,27654.4335085602
+SYC,SC,"Seychelles","Sub-Saharan Africa","High income",NY.GDP.PCAP.PP.KD,2025,30638.7217194523
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,3176.23681292996
+SGP,SG,"Singapore","East Asia & Pacific","High income",NY.GDP.PCAP.PP.KD,2025,139592.612210761
+SXM,SX,"Sint Maarten (Dutch part)","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,48320.111557739
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,40685.1886720526
+SVN,SI,"Slovenia","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,49529.3664719232
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,2382.1314520674
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1418.07023548054
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",NY.GDP.PCAP.PP.KD,2025,14133.727667756
+ESP,ES,"Spain","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,49256.8555004703
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,14582.7603740279
+KNA,KN,"St. Kitts and Nevis","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,31254.259746513
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,24502.9697004504
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,19341.9624491176
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,1873.38562011719
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",NY.GDP.PCAP.PP.KD,2025,19647.7521431626
+SWE,SE,"Sweden","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,63880.1866391235
+CHE,CH,"Switzerland","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,85777.1755166961
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",NY.GDP.PCAP.PP.KD,2022,4579.43972456789
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5061.84700623649
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,3820.61181640625
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,22431.4910475958
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,4207.17266929078
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,3485.98184512074
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,7547.21931054044
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,31904.0491346111
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",NY.GDP.PCAP.PP.KD,2025,13017.6340422977
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,37402.1028741348
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,19313.9430262026
+TCA,TC,"Turks and Caicos Islands","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,34621.6326911349
+TUV,TV,"Tuvalu","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,6206.22865676836
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",NY.GDP.PCAP.PP.KD,2025,2980.37942135499
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",NY.GDP.PCAP.PP.KD,2025,16155.0732421875
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",NY.GDP.PCAP.PP.KD,2025,72405.1304739482
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",NY.GDP.PCAP.PP.KD,2025,54158.7033622163
+USA,US,"United States","North America","High income",NY.GDP.PCAP.PP.KD,2025,76931.3106990405
+URY,UY,"Uruguay","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2025,32741.6246877909
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",NY.GDP.PCAP.PP.KD,2025,13338.9000058913
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",NY.GDP.PCAP.PP.KD,2025,3889.80313517231
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",NY.GDP.PCAP.PP.KD,2025,15457.3499403546
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",NY.GDP.PCAP.PP.KD,2022,46479.2996685325
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",NY.GDP.PCAP.PP.KD,2025,4272.45762077019
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,3800.99354261275
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",NY.GDP.PCAP.PP.KD,2025,5542.02728725494
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",SP.POP.1564.TO,2025,24120179
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,1545386
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.1564.TO,2025,30011643
+ASM,AS,"American Samoa","East Asia & Pacific","High income",SP.POP.1564.TO,2025,29971
+AND,AD,"Andorra","Europe & Central Asia","High income",SP.POP.1564.TO,2025,59541
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,20693794
+ATG,AG,"Antigua and Barbuda","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,66129
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,30422322
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,2054737
+ABW,AW,"Aruba","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,71993
+AUS,AU,"Australia","East Asia & Pacific","High income",SP.POP.1564.TO,2025,17733838
+AUT,AT,"Austria","Europe & Central Asia","High income",SP.POP.1564.TO,2025,5962004
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,7132750
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,283562
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,1243547
+BGD,BD,"Bangladesh","South Asia","Lower middle income",SP.POP.1564.TO,2025,115401404
+BRB,BB,"Barbados","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,186107
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,5978826
+BEL,BE,"Belgium","Europe & Central Asia","High income",SP.POP.1564.TO,2025,7549185
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,289711
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,8234974
+BMU,BM,"Bermuda","North America","High income",SP.POP.1564.TO,2025,41340
+BTN,BT,"Bhutan","South Asia","Lower middle income",SP.POP.1564.TO,2025,581670
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",SP.POP.1564.TO,2025,8155505
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,2018817
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",SP.POP.1564.TO,2025,1638744
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,147123684
+VGB,VG,"British Virgin Islands","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,30120
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",SP.POP.1564.TO,2025,336390
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",SP.POP.1564.TO,2025,4074529
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,13516880
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,7694426
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",SP.POP.1564.TO,2025,359378
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,11445126
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,16751853
+CAN,CA,"Canada","North America","High income",SP.POP.1564.TO,2025,26973329
+CYM,KY,"Cayman Islands","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,56451
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,2708090
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,10905005
+CHI,JG,"Channel Islands","Europe & Central Asia","High income",SP.POP.1564.TO,2025,110433
+CHL,CL,"Chile","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,13676187
+CHN,CN,"China","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,980126399
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,37294820
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,518018
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,57506566
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,3695842
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,3552415
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,18609973
+HRV,HR,"Croatia","Europe & Central Asia","High income",SP.POP.1564.TO,2025,2429156
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,7430870
+CUW,CW,"Curacao","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,106951
+CYP,CY,"Cyprus","Europe & Central Asia","High income",SP.POP.1564.TO,2025,945638
+CZE,CZ,"Czechia","Europe & Central Asia","High income",SP.POP.1564.TO,2025,6955107
+DNK,DK,"Denmark","Europe & Central Asia","High income",SP.POP.1564.TO,2025,3804949
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.1564.TO,2025,784152
+DMA,DM,"Dominica","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,45576
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,7558944
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,12346520
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.1564.TO,2025,74774809
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,4284402
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",SP.POP.1564.TO,2025,1146570
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,2097521
+EST,EE,"Estonia","Europe & Central Asia","High income",SP.POP.1564.TO,2025,859427
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,787097
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,78471564
+FRO,FO,"Faroe Islands","Europe & Central Asia","High income",SP.POP.1564.TO,2025,34206
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,620889
+FIN,FI,"Finland","Europe & Central Asia","High income",SP.POP.1564.TO,2025,3469516
+FRA,FR,"France","Europe & Central Asia","High income",SP.POP.1564.TO,2025,42249374
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",SP.POP.1564.TO,2025,196592
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",SP.POP.1564.TO,2025,1546207
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,1611183
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,2500022
+DEU,DE,"Germany","Europe & Central Asia","High income",SP.POP.1564.TO,2025,52126913
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,21312986
+GIB,GI,"Gibraltar","Europe & Central Asia","High income",SP.POP.1564.TO,2025,25912
+GRC,GR,"Greece","Europe & Central Asia","High income",SP.POP.1564.TO,2025,6506700
+GRL,GL,"Greenland","Europe & Central Asia","High income",SP.POP.1564.TO,2025,38491
+GRD,GD,"Grenada","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,80193
+GUM,GU,"Guam","East Asia & Pacific","High income",SP.POP.1564.TO,2025,103152
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,11962255
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,8452616
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,1314563
+GUY,GY,"Guyana","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,535750
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",SP.POP.1564.TO,2025,7670052
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",SP.POP.1564.TO,2025,7175291
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",SP.POP.1564.TO,2025,4950872
+HUN,HU,"Hungary","Europe & Central Asia","High income",SP.POP.1564.TO,2025,6135564
+ISL,IS,"Iceland","Europe & Central Asia","High income",SP.POP.1564.TO,2025,260623
+IND,IN,"India","South Asia","Lower middle income",SP.POP.1564.TO,2025,1001696269
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,194890399
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.1564.TO,2025,64135210
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.1564.TO,2025,28458766
+IRL,IE,"Ireland","Europe & Central Asia","High income",SP.POP.1564.TO,2025,3597132
+IMN,IM,"Isle of Man","Europe & Central Asia","High income",SP.POP.1564.TO,2025,52561
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,6088301
+ITA,IT,"Italy","Europe & Central Asia","High income",SP.POP.1564.TO,2025,37278414
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,2074923
+JPN,JP,"Japan","East Asia & Pacific","High income",SP.POP.1564.TO,2025,72499552
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.1564.TO,2025,7494228
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,12893926
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,34934452
+KIR,KI,"Kiribati","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,83613
+PRK,KP,"Korea, Dem. People's Rep.","East Asia & Pacific","Low income",SP.POP.1564.TO,2025,18164399
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",SP.POP.1564.TO,2025,35902741
+XKX,XK,"Kosovo","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,1100906
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,3836386
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",SP.POP.1564.TO,2025,4561968
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,5145215
+LVA,LV,"Latvia","Europe & Central Asia","High income",SP.POP.1564.TO,2025,1160200
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.1564.TO,2025,3741835
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,1465674
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,3300298
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.1564.TO,2025,5068925
+LIE,LI,"Liechtenstein","Europe & Central Asia","High income",SP.POP.1564.TO,2025,26440
+LTU,LT,"Lithuania","Europe & Central Asia","High income",SP.POP.1564.TO,2025,1871370
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",SP.POP.1564.TO,2025,469829
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",SP.POP.1564.TO,2025,488335
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,18855173
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,12726492
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,25421096
+MDV,MV,"Maldives","South Asia","Upper middle income",SP.POP.1564.TO,2025,402582
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,13063829
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,386881
+MHL,MH,"Marshall Islands","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,22215
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,2889731
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",SP.POP.1564.TO,2025,887388
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,88915724
+FSM,FM,"Micronesia, Fed. Sts.","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,70851
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,1512031
+MCO,MC,"Monaco","Europe & Central Asia","High income",SP.POP.1564.TO,2025,19254
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,2251197
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,397706
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.1564.TO,2025,25498901
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,18919550
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,37517374
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,1841967
+NRU,NR,"Naoero","East Asia & Pacific","High income",SP.POP.1564.TO,2025,7195
+NPL,NP,"Nepal","South Asia","Lower middle income",SP.POP.1564.TO,2025,19347692
+NLD,NL,"Netherlands","Europe & Central Asia","High income",SP.POP.1564.TO,2025,11611417
+NCL,NC,"New Caledonia","East Asia & Pacific","High income",SP.POP.1564.TO,2025,198265
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",SP.POP.1564.TO,2025,3435132
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",SP.POP.1564.TO,2025,4624236
+NER,NE,"Niger","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,14281544
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,133991180
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,1182357
+MNP,MP,"Northern Mariana Islands","East Asia & Pacific","High income",SP.POP.1564.TO,2025,29602
+NOR,NO,"Norway","Europe & Central Asia","High income",SP.POP.1564.TO,2025,3646833
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,4010720
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.1564.TO,2025,151585194
+PLW,PW,"Palau","East Asia & Pacific","High income",SP.POP.1564.TO,2025,12405
+PAN,PA,"Panama","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,3008610
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,6809239
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,4552204
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,23138487
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,78407418
+POL,PL,"Poland","Europe & Central Asia","High income",SP.POP.1564.TO,2025,23591829
+PRT,PT,"Portugal","Europe & Central Asia","High income",SP.POP.1564.TO,2025,7110655
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,2021972
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,2393511
+ROU,RO,"Romania","Europe & Central Asia","High income",SP.POP.1564.TO,2025,12245360
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",SP.POP.1564.TO,2025,93543032
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,8589557
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,122526
+SMR,SM,"San Marino","Europe & Central Asia","High income",SP.POP.1564.TO,2025,22171
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,140789
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,27109801
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,11096220
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,4106244
+SYC,SC,"Seychelles","Sub-Saharan Africa","High income",SP.POP.1564.TO,2025,87738
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,5209467
+SGP,SG,"Singapore","East Asia & Pacific","High income",SP.POP.1564.TO,2025,4528368
+SXM,SX,"Sint Maarten (Dutch part)","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,31060
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",SP.POP.1564.TO,2025,3540691
+SVN,SI,"Slovenia","Europe & Central Asia","High income",SP.POP.1564.TO,2025,1350316
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,501289
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,9990238
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",SP.POP.1564.TO,2025,43634244
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,7183876
+ESP,ES,"Spain","Europe & Central Asia","High income",SP.POP.1564.TO,2025,32448138
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",SP.POP.1564.TO,2025,14320772
+KNA,KN,"St. Kitts and Nevis","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,32819
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,131133
+MAF,MF,"St. Martin (French part)","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,14787
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,66828
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,29137268
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",SP.POP.1564.TO,2025,425317
+SWE,SE,"Sweden","Europe & Central Asia","High income",SP.POP.1564.TO,2025,6610247
+CHE,CH,"Switzerland","Europe & Central Asia","High income",SP.POP.1564.TO,2025,5878301
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",SP.POP.1564.TO,2025,17168302
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",SP.POP.1564.TO,2025,6479060
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,38530560
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,49824787
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,874596
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,4819719
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,60408
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,951721
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.1564.TO,2025,8211984
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,58746219
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,4874057
+TCA,TC,"Turks and Caicos Islands","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,33898
+TUV,TV,"Tuvalu","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,5689
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",SP.POP.1564.TO,2025,28087155
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",SP.POP.1564.TO,2025,26246998
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.1564.TO,2025,9467296
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",SP.POP.1564.TO,2025,44017378
+USA,US,"United States","North America","High income",SP.POP.1564.TO,2025,220498172
+URY,UY,"Uruguay","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,2227837
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",SP.POP.1564.TO,2025,23210348
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",SP.POP.1564.TO,2025,193257
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",SP.POP.1564.TO,2025,18554732
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",SP.POP.1564.TO,2025,68730842
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",SP.POP.1564.TO,2025,62709
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.1564.TO,2025,3170063
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",SP.POP.1564.TO,2025,23574776
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,12497248
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",SP.POP.1564.TO,2025,9518709
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",SP.POP.TOTL,2025,43844111
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,2349622
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.TOTL,2025,47435312
+ASM,AS,"American Samoa","East Asia & Pacific","High income",SP.POP.TOTL,2025,46029
+AND,AD,"Andorra","Europe & Central Asia","High income",SP.POP.TOTL,2025,82904
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,39040039
+ATG,AG,"Antigua and Barbuda","Latin America & Caribbean","High income",SP.POP.TOTL,2025,94209
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,45851378
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,3086600
+ABW,AW,"Aruba","Latin America & Caribbean","High income",SP.POP.TOTL,2025,109545
+AUS,AU,"Australia","East Asia & Pacific","High income",SP.POP.TOTL,2025,27611026
+AUT,AT,"Austria","Europe & Central Asia","High income",SP.POP.TOTL,2025,9206585
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,10243620
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",SP.POP.TOTL,2025,403033
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,1603260
+BGD,BD,"Bangladesh","South Asia","Lower middle income",SP.POP.TOTL,2025,175686899
+BRB,BB,"Barbados","Latin America & Caribbean","High income",SP.POP.TOTL,2025,282623
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,9082690
+BEL,BE,"Belgium","Europe & Central Asia","High income",SP.POP.TOTL,2025,11919402
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,422924
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,14814460
+BMU,BM,"Bermuda","North America","High income",SP.POP.TOTL,2025,64555
+BTN,BT,"Bhutan","South Asia","Lower middle income",SP.POP.TOTL,2025,796682
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",SP.POP.TOTL,2025,12581843
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,3140095
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",SP.POP.TOTL,2025,2562122
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,212812405
+VGB,VG,"British Virgin Islands","Latin America & Caribbean","High income",SP.POP.TOTL,2025,39732
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",SP.POP.TOTL,2025,466330
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",SP.POP.TOTL,2025,6430284
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,24074580
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,14390003
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",SP.POP.TOTL,2025,527326
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,17847982
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,29879337
+CAN,CA,"Canada","North America","High income",SP.POP.TOTL,2025,41651653
+CYM,KY,"Cayman Islands","Latin America & Caribbean","High income",SP.POP.TOTL,2025,75844
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,5513282
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,21003705
+CHI,JG,"Channel Islands","Europe & Central Asia","High income",SP.POP.TOTL,2025,168466
+CHL,CL,"Chile","Latin America & Caribbean","High income",SP.POP.TOTL,2025,19859921
+CHN,CN,"China","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,1406585000
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,53425635
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,882847
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,112832473
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,6484437
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",SP.POP.TOTL,2025,5152950
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,32711547
+HRV,HR,"Croatia","Europe & Central Asia","High income",SP.POP.TOTL,2025,3874993
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,10937203
+CUW,CW,"Curacao","Latin America & Caribbean","High income",SP.POP.TOTL,2025,157060
+CYP,CY,"Cyprus","Europe & Central Asia","High income",SP.POP.TOTL,2025,1370754
+CZE,CZ,"Czechia","Europe & Central Asia","High income",SP.POP.TOTL,2025,10912670
+DNK,DK,"Denmark","Europe & Central Asia","High income",SP.POP.TOTL,2025,6009169
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.TOTL,2025,1184076
+DMA,DM,"Dominica","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,65871
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,11520487
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,18289896
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.TOTL,2025,118365995
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,6365503
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",SP.POP.TOTL,2025,1938431
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,3607003
+EST,EE,"Estonia","Europe & Central Asia","High income",SP.POP.TOTL,2025,1365370
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,1256174
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,135472051
+FRO,FO,"Faroe Islands","Europe & Central Asia","High income",SP.POP.TOTL,2025,54862
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,933154
+FIN,FI,"Finland","Europe & Central Asia","High income",SP.POP.TOTL,2025,5644426
+FRA,FR,"France","Europe & Central Asia","High income",SP.POP.TOTL,2025,68997455
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",SP.POP.TOTL,2025,282465
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",SP.POP.TOTL,2025,2593130
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,2822093
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,3935766
+DEU,DE,"Germany","Europe & Central Asia","High income",SP.POP.TOTL,2025,83522129
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,35064272
+GIB,GI,"Gibraltar","Europe & Central Asia","High income",SP.POP.TOTL,2025,40126
+GRC,GR,"Greece","Europe & Central Asia","High income",SP.POP.TOTL,2025,10369461
+GRL,GL,"Greenland","Europe & Central Asia","High income",SP.POP.TOTL,2025,56831
+GRD,GD,"Grenada","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,117303
+GUM,GU,"Guam","East Asia & Pacific","High income",SP.POP.TOTL,2025,168999
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,18687881
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,15099727
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,2249515
+GUY,GY,"Guyana","Latin America & Caribbean","High income",SP.POP.TOTL,2025,835986
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",SP.POP.TOTL,2025,11906095
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",SP.POP.TOTL,2025,11005850
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",SP.POP.TOTL,2025,7498900
+HUN,HU,"Hungary","Europe & Central Asia","High income",SP.POP.TOTL,2025,9513965
+ISL,IS,"Iceland","Europe & Central Asia","High income",SP.POP.TOTL,2025,391884
+IND,IN,"India","South Asia","Lower middle income",SP.POP.TOTL,2025,1463865525
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,285721236
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.TOTL,2025,92417681
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.TOTL,2025,47020774
+IRL,IE,"Ireland","Europe & Central Asia","High income",SP.POP.TOTL,2025,5475422
+IMN,IM,"Isle of Man","Europe & Central Asia","High income",SP.POP.TOTL,2025,84118
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,10122800
+ITA,IT,"Italy","Europe & Central Asia","High income",SP.POP.TOTL,2025,58943146
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,2837077
+JPN,JP,"Japan","East Asia & Pacific","High income",SP.POP.TOTL,2025,123366734
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.TOTL,2025,11520684
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,20843754
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,57532493
+KIR,KI,"Kiribati","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,136488
+PRK,KP,"Korea, Dem. People's Rep.","East Asia & Pacific","Low income",SP.POP.TOTL,2025,26571036
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",SP.POP.TOTL,2025,51684564
+XKX,XK,"Kosovo","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,1583956
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,4865298
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",SP.POP.TOTL,2025,7343064
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,7873046
+LVA,LV,"Latvia","Europe & Central Asia","High income",SP.POP.TOTL,2025,1852831
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.TOTL,2025,5849421
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,2363325
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,5731206
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SP.POP.TOTL,2025,7458555
+LIE,LI,"Liechtenstein","Europe & Central Asia","High income",SP.POP.TOTL,2025,41057
+LTU,LT,"Lithuania","Europe & Central Asia","High income",SP.POP.TOTL,2025,2889128
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",SP.POP.TOTL,2025,686466
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",SP.POP.TOTL,2025,685900
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,32740678
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,22216120
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,35977838
+MDV,MV,"Maldives","South Asia","Upper middle income",SP.POP.TOTL,2025,529676
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,25198821
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,581252
+MHL,MH,"Marshall Islands","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,36282
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,5315065
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",SP.POP.TOTL,2025,1243741
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,131946900
+FSM,FM,"Micronesia, Fed. Sts.","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,113683
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,2377108
+MCO,MC,"Monaco","Europe & Central Asia","High income",SP.POP.TOTL,2025,38341
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,3572835
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,623115
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.TOTL,2025,38430770
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,35631653
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,54850648
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,3092816
+NRU,NR,"Naoero","East Asia & Pacific","High income",SP.POP.TOTL,2025,12025
+NPL,NP,"Nepal","South Asia","Lower middle income",SP.POP.TOTL,2025,29618118
+NLD,NL,"Netherlands","Europe & Central Asia","High income",SP.POP.TOTL,2025,18087118
+NCL,NC,"New Caledonia","East Asia & Pacific","High income",SP.POP.TOTL,2025,295333
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",SP.POP.TOTL,2025,5324700
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",SP.POP.TOTL,2025,7007502
+NER,NE,"Niger","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,27917831
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,237527782
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,1820509
+MNP,MP,"Northern Mariana Islands","East Asia & Pacific","High income",SP.POP.TOTL,2025,43541
+NOR,NO,"Norway","Europe & Central Asia","High income",SP.POP.TOTL,2025,5610870
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,5494691
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.TOTL,2025,255219554
+PLW,PW,"Palau","East Asia & Pacific","High income",SP.POP.TOTL,2025,17663
+PAN,PA,"Panama","Latin America & Caribbean","High income",SP.POP.TOTL,2025,4571189
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,10762817
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,7013078
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,34576665
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,116786962
+POL,PL,"Poland","Europe & Central Asia","High income",SP.POP.TOTL,2025,36415130
+PRT,PT,"Portugal","Europe & Central Asia","High income",SP.POP.TOTL,2025,11405627
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",SP.POP.TOTL,2025,3184835
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,2873401
+ROU,RO,"Romania","Europe & Central Asia","High income",SP.POP.TOTL,2025,19042237
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",SP.POP.TOTL,2025,143513328
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,14569341
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,219306
+SMR,SM,"San Marino","Europe & Central Asia","High income",SP.POP.TOTL,2025,34109
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,240254
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,36973555
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,18931966
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,6549901
+SYC,SC,"Seychelles","Sub-Saharan Africa","High income",SP.POP.TOTL,2025,122730
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,8819794
+SGP,SG,"Singapore","East Asia & Pacific","High income",SP.POP.TOTL,2025,6111175
+SXM,SX,"Sint Maarten (Dutch part)","Latin America & Caribbean","High income",SP.POP.TOTL,2025,43923
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",SP.POP.TOTL,2025,5414429
+SVN,SI,"Slovenia","Europe & Central Asia","High income",SP.POP.TOTL,2025,2132979
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,838645
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,19654739
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",SP.POP.TOTL,2025,64747319
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,12188788
+ESP,ES,"Spain","Europe & Central Asia","High income",SP.POP.TOTL,2025,49359198
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",SP.POP.TOTL,2025,21756000
+KNA,KN,"St. Kitts and Nevis","Latin America & Caribbean","High income",SP.POP.TOTL,2025,46922
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,180149
+MAF,MF,"St. Martin (French part)","Latin America & Caribbean","High income",SP.POP.TOTL,2025,24941
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,99924
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,51662147
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",SP.POP.TOTL,2025,639850
+SWE,SE,"Sweden","Europe & Central Asia","High income",SP.POP.TOTL,2025,10596620
+CHE,CH,"Switzerland","Europe & Central Asia","High income",SP.POP.TOTL,2025,9087659
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",SP.POP.TOTL,2025,25731836
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",SP.POP.TOTL,2025,10786734
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,70545865
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,71619863
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,1418517
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,8591626
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,103742
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",SP.POP.TOTL,2025,1367764
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.TOTL,2025,12348573
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,85878556
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,7618847
+TCA,TC,"Turks and Caicos Islands","Latin America & Caribbean","High income",SP.POP.TOTL,2025,46855
+TUV,TV,"Tuvalu","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,9492
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",SP.POP.TOTL,2025,51384894
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",SP.POP.TOTL,2025,38980376
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",SP.POP.TOTL,2025,11513149
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",SP.POP.TOTL,2025,69502000
+USA,US,"United States","North America","High income",SP.POP.TOTL,2025,341784857
+URY,UY,"Uruguay","Latin America & Caribbean","High income",SP.POP.TOTL,2025,3384688
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",SP.POP.TOTL,2025,37053428
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",SP.POP.TOTL,2025,335169
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",SP.POP.TOTL,2025,28516896
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",SP.POP.TOTL,2025,101598527
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",SP.POP.TOTL,2025,103792
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SP.POP.TOTL,2025,5413596
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",SP.POP.TOTL,2025,41773878
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,21913874
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",SP.POP.TOTL,2025,16950795
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",EG.ELC.ACCS.ZS,2024,87.8
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+AND,AD,"Andorra","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,55.5
+ATG,AG,"Antigua and Barbuda","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,98.4
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+ABW,AW,"Aruba","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+AUS,AU,"Australia","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+AUT,AT,"Austria","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+BGD,BD,"Bangladesh","South Asia","Lower middle income",EG.ELC.ACCS.ZS,2024,99.5
+BRB,BB,"Barbados","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+BEL,BE,"Belgium","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,99.6
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,59
+BMU,BM,"Bermuda","North America","High income",EG.ELC.ACCS.ZS,2024,100
+BTN,BT,"Bhutan","South Asia","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",EG.ELC.ACCS.ZS,2024,96.6
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",EG.ELC.ACCS.ZS,2024,80.2
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,99.8
+VGB,VG,"British Virgin Islands","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,34
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,20.1
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",EG.ELC.ACCS.ZS,2024,98.4
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,99.2
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,72
+CAN,CA,"Canada","North America","High income",EG.ELC.ACCS.ZS,2024,100
+CYM,KY,"Cayman Islands","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,18.2
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,13.4
+CHI,JG,"Channel Islands","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+CHL,CL,"Chile","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,99
+CHN,CN,"China","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,98.9
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,91.7
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,22.5
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,53
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,99.8
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,72.9
+HRV,HR,"Croatia","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+CUW,CW,"Curacao","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+CYP,CY,"Cyprus","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+CZE,CZ,"Czechia","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+DNK,DK,"Denmark","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",EG.ELC.ACCS.ZS,2024,69.2
+DMA,DM,"Dominica","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,99.5
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,98.5
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,98.7
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",EG.ELC.ACCS.ZS,2024,65.1
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,55.3
+EST,EE,"Estonia","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,89.3
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,56.6
+FRO,FO,"Faroe Islands","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,95.9
+FIN,FI,"Finland","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+FRA,FR,"France","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",EG.ELC.ACCS.ZS,2024,95.1
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,69
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+DEU,DE,"Germany","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,91.9
+GIB,GI,"Gibraltar","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+GRC,GR,"Greece","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+GRL,GL,"Greenland","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+GRD,GD,"Grenada","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,95.6
+GUM,GU,"Guam","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,90.9
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,53.8
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,43.7
+GUY,GY,"Guyana","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,93
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",EG.ELC.ACCS.ZS,2024,53.9
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",EG.ELC.ACCS.ZS,2024,95.5
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+HUN,HU,"Hungary","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+ISL,IS,"Iceland","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+IND,IN,"India","South Asia","Lower middle income",EG.ELC.ACCS.ZS,2024,99.9
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,99.9
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+IRL,IE,"Ireland","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+IMN,IM,"Isle of Man","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+ITA,IT,"Italy","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,97.7
+JPN,JP,"Japan","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,77
+KIR,KI,"Kiribati","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,97.7
+PRK,KP,"Korea, Dem. People's Rep.","East Asia & Pacific","Low income",EG.ELC.ACCS.ZS,2024,61.4
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+XKX,XK,"Kosovo","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,1999,100
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,96.5
+LVA,LV,"Latvia","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,60.6
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,34.9
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",EG.ELC.ACCS.ZS,2024,77.4
+LIE,LI,"Liechtenstein","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+LTU,LT,"Lithuania","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,42.5
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,15.6
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+MDV,MV,"Maldives","South Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,49.5
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+MHL,MH,"Marshall Islands","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,97.2
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,52.2
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,99.8
+FSM,FM,"Micronesia, Fed. Sts.","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,88.9
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+MCO,MC,"Monaco","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,99.1
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,36.9
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,80.4
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,59.3
+NRU,NR,"Naoero","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+NPL,NP,"Nepal","South Asia","Lower middle income",EG.ELC.ACCS.ZS,2024,97.9
+NLD,NL,"Netherlands","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+NCL,NC,"New Caledonia","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",EG.ELC.ACCS.ZS,2024,88.7
+NER,NE,"Niger","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,21.3
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,62.5
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+MNP,MP,"Northern Mariana Islands","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+NOR,NO,"Norway","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",EG.ELC.ACCS.ZS,2024,95.7
+PLW,PW,"Palau","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+PAN,PA,"Panama","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,96
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,43.3
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,99.8
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,96.5
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,94.8
+POL,PL,"Poland","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+PRT,PT,"Portugal","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+ROU,RO,"Romania","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,72
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+SMR,SM,"San Marino","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,77.7
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,82.9
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+SYC,SC,"Seychelles","Sub-Saharan Africa","High income",EG.ELC.ACCS.ZS,2024,100
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,39.2
+SGP,SG,"Singapore","East Asia & Pacific","High income",EG.ELC.ACCS.ZS,2024,100
+SXM,SX,"Sint Maarten (Dutch part)","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+SVN,SI,"Slovenia","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,81.5
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,54.4
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",EG.ELC.ACCS.ZS,2024,90.2
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,5.4
+ESP,ES,"Spain","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+KNA,KN,"St. Kitts and Nevis","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+MAF,MF,"St. Martin (French part)","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,66
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",EG.ELC.ACCS.ZS,2024,99
+SWE,SE,"Sweden","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+CHE,CH,"Switzerland","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",EG.ELC.ACCS.ZS,2024,89.3
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",EG.ELC.ACCS.ZS,2024,99.9
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,52.4
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,94.3
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,61.1
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+TCA,TC,"Turks and Caicos Islands","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+TUV,TV,"Tuvalu","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",EG.ELC.ACCS.ZS,2024,55.3
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",EG.ELC.ACCS.ZS,2024,100
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",EG.ELC.ACCS.ZS,2024,100
+USA,US,"United States","North America","High income",EG.ELC.ACCS.ZS,2024,100
+URY,UY,"Uruguay","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",EG.ELC.ACCS.ZS,2024,65.5
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",EG.ELC.ACCS.ZS,2024,100
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",EG.ELC.ACCS.ZS,2024,100
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",EG.ELC.ACCS.ZS,2024,100
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",EG.ELC.ACCS.ZS,2024,86.3
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,53.6
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",EG.ELC.ACCS.ZS,2024,62
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",SL.UEM.1524.ZS,2025,16.785
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,25.567
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.1524.ZS,2025,29.444
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,27.229
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,19.188
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,26.244
+AUS,AU,"Australia","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,9.61
+AUT,AT,"Austria","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,10.998
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,13.091
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,19.248
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,5.416
+BGD,BD,"Bangladesh","South Asia","Lower middle income",SL.UEM.1524.ZS,2025,9.385
+BRB,BB,"Barbados","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,18.479
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,9.183
+BEL,BE,"Belgium","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,17.777
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,19.321
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,2.887
+BTN,BT,"Bhutan","South Asia","Lower middle income",SL.UEM.1524.ZS,2025,17.052
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",SL.UEM.1524.ZS,2025,5.013
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,28.201
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",SL.UEM.1524.ZS,2025,46.004
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,13.981
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,18.23
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,10.152
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,6.438
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,1.678
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",SL.UEM.1524.ZS,2025,28.415
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",SL.UEM.1524.ZS,2025,0.711
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,6.548
+CAN,CA,"Canada","North America","High income",SL.UEM.1524.ZS,2025,13.8
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,10.086
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,1.457
+CHI,JG,"Channel Islands","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,14.126
+CHL,CL,"Chile","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,21.635
+CHN,CN,"China","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,15.795
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,17.653
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,8.753
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,7.848
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,40.501
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,19.949
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,4.011
+HRV,HR,"Croatia","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,16.474
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,4.277
+CYP,CY,"Cyprus","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,12.709
+CZE,CZ,"Czechia","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,9.219
+DNK,DK,"Denmark","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,11.737
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.1524.ZS,2025,76.766
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,12.312
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,8.16
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.1524.ZS,2025,18.293
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,7.809
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",SL.UEM.1524.ZS,2025,15.736
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,10.241
+EST,EE,"Estonia","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,19.695
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,54.329
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,5.353
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,15.208
+FIN,FI,"Finland","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,21.479
+FRA,FR,"France","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,18.89
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,36.566
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",SL.UEM.1524.ZS,2025,36.281
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,10.863
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,30.258
+DEU,DE,"Germany","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,6.862
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,5.826
+GRC,GR,"Greece","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,21.389
+GUM,GU,"Guam","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,13.813
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,4.764
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,7.017
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,2.844
+GUY,GY,"Guyana","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,24.896
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",SL.UEM.1524.ZS,2025,37.518
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",SL.UEM.1524.ZS,2025,8.526
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,8.958
+HUN,HU,"Hungary","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,14.205
+ISL,IS,"Iceland","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,8.671
+IND,IN,"India","South Asia","Lower middle income",SL.UEM.1524.ZS,2025,16.022
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,12.977
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.1524.ZS,2025,21.9
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.1524.ZS,2025,32.012
+IRL,IE,"Ireland","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,10.493
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,6.032
+ITA,IT,"Italy","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,20.545
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,10.809
+JPN,JP,"Japan","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,3.898
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.1524.ZS,2025,38.876
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,3.806
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,15.246
+PRK,KP,"Korea, Dem. People's Rep.","East Asia & Pacific","Low income",SL.UEM.1524.ZS,2025,7.899
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,6.695
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,15.058
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",SL.UEM.1524.ZS,2025,8.228
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",SL.UEM.1524.ZS,2025,2.384
+LVA,LV,"Latvia","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,12.95
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.1524.ZS,2023,22.744
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,24.672
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,2.297
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.1524.ZS,2025,50.057
+LTU,LT,"Lithuania","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,13.756
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,21.467
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,6.779
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,5.247
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,6.947
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,11.953
+MDV,MV,"Maldives","South Asia","Upper middle income",SL.UEM.1524.ZS,2025,15.694
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,3.877
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,8.431
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,22.921
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",SL.UEM.1524.ZS,2025,17.374
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,5.714
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,4.197
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,11.71
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,24.438
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.1524.ZS,2025,21.882
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,11.61
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",SL.UEM.1524.ZS,2025,9.806
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,38.05
+NPL,NP,"Nepal","South Asia","Lower middle income",SL.UEM.1524.ZS,2025,20.559
+NLD,NL,"Netherlands","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,8.833
+NCL,NC,"New Caledonia","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,33.109
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,14.355
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",SL.UEM.1524.ZS,2025,9.543
+NER,NE,"Niger","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,0.457
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,5.34
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,28.75
+NOR,NO,"Norway","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,13.423
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,13.885
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.1524.ZS,2025,9.594
+PAN,PA,"Panama","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,19.768
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",SL.UEM.1524.ZS,2025,3.785
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,11.687
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,9.453
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,7.041
+POL,PL,"Poland","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,10.699
+PRT,PT,"Portugal","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,20.221
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,13.984
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,0.559
+ROU,RO,"Romania","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,24.544
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,7.613
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,16.408
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,12.977
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,8.794
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,10.01
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,3.616
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,20.926
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,3.72
+SGP,SG,"Singapore","East Asia & Pacific","High income",SL.UEM.1524.ZS,2025,6.781
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,18.427
+SVN,SI,"Slovenia","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,9.536
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",SL.UEM.1524.ZS,2025,2.759
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,34.23
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",SL.UEM.1524.ZS,2025,59.93
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2023,18.524
+ESP,ES,"Spain","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,24.745
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",SL.UEM.1524.ZS,2025,18.578
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,20.251
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,41.947
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2022,12
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",SL.UEM.1524.ZS,2025,25.438
+SWE,SE,"Sweden","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,24.312
+CHE,CH,"Switzerland","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,9.041
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",SL.UEM.1524.ZS,2025,33.101
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",SL.UEM.1524.ZS,2025,14.594
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,2.381
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,4.531
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",SL.UEM.1524.ZS,2025,3.717
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,3.436
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,6.029
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,8.216
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.1524.ZS,2025,38.075
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,16.042
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2025,10.023
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",SL.UEM.1524.ZS,2025,4.183
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",SL.UEM.1524.ZS,2021,19.145
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.1524.ZS,2025,6.451
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",SL.UEM.1524.ZS,2025,14.647
+USA,US,"United States","North America","High income",SL.UEM.1524.ZS,2025,9.34
+URY,UY,"Uruguay","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,25.149
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",SL.UEM.1524.ZS,2025,11.381
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",SL.UEM.1524.ZS,2025,11.343
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",SL.UEM.1524.ZS,2025,10.444
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",SL.UEM.1524.ZS,2025,6.165
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",SL.UEM.1524.ZS,2025,24.196
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.1524.ZS,2022,36.092
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",SL.UEM.1524.ZS,2025,32.598
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,10.47
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",SL.UEM.1524.ZS,2025,15.548
+AFG,AF,"Afghanistan","Middle East, North Africa, Afghanistan & Pakistan","Low income",SL.UEM.TOTL.ZS,2025,13.351
+ALB,AL,"Albania","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,10.926
+DZA,DZ,"Algeria","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.TOTL.ZS,2025,11.633
+AGO,AO,"Angola","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,14.108
+ARG,AR,"Argentina","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,7.145
+ARM,AM,"Armenia","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,12.871
+AUS,AU,"Australia","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,4.09
+AUT,AT,"Austria","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,5.582
+AZE,AZ,"Azerbaijan","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,5.457
+BHS,BS,"Bahamas, The","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,9.207
+BHR,BH,"Bahrain","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,1.102
+BGD,BD,"Bangladesh","South Asia","Lower middle income",SL.UEM.TOTL.ZS,2025,3.778
+BRB,BB,"Barbados","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,6.524
+BLR,BY,"Belarus","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,3.38
+BEL,BE,"Belgium","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,5.906
+BLZ,BZ,"Belize","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,8.856
+BEN,BJ,"Benin","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,1.589
+BTN,BT,"Bhutan","South Asia","Lower middle income",SL.UEM.TOTL.ZS,2025,3.227
+BOL,BO,"Bolivia","Latin America & Caribbean","Lower middle income",SL.UEM.TOTL.ZS,2025,2.967
+BIH,BA,"Bosnia and Herzegovina","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,11.037
+BWA,BW,"Botswana","Sub-Saharan Africa","Upper middle income",SL.UEM.TOTL.ZS,2025,24.477
+BRA,BR,"Brazil","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,5.97
+BRN,BN,"Brunei Darussalam","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,5.277
+BGR,BG,"Bulgaria","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,3.536
+BFA,BF,"Burkina Faso","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,3.477
+BDI,BI,"Burundi","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,0.922
+CPV,CV,"Cabo Verde","Sub-Saharan Africa","Upper middle income",SL.UEM.TOTL.ZS,2025,11.939
+KHM,KH,"Cambodia","East Asia & Pacific","Lower middle income",SL.UEM.TOTL.ZS,2025,0.263
+CMR,CM,"Cameroon","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,3.602
+CAN,CA,"Canada","North America","High income",SL.UEM.TOTL.ZS,2025,6.907
+CAF,CF,"Central African Republic","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,6.251
+TCD,TD,"Chad","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,1.057
+CHI,JG,"Channel Islands","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,6.169
+CHL,CL,"Chile","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,8.974
+CHN,CN,"China","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,4.615
+COL,CO,"Colombia","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,8.29
+COM,KM,"Comoros","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,3.819
+COD,CD,"Congo, Dem. Rep.","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,4.434
+COG,CG,"Congo, Rep.","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,19.876
+CRI,CR,"Costa Rica","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,6.843
+CIV,CI,"Cote d'Ivoire","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,2.323
+HRV,HR,"Croatia","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,5.002
+CUB,CU,"Cuba","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,1.746
+CYP,CY,"Cyprus","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,4.924
+CZE,CZ,"Czechia","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,2.825
+DNK,DK,"Denmark","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,5.529
+DJI,DJ,"Djibouti","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.TOTL.ZS,2025,26.015
+DOM,DO,"Dominican Republic","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,5.092
+ECU,EC,"Ecuador","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,3.308
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.TOTL.ZS,2025,6.781
+SLV,SV,"El Salvador","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,3.303
+GNQ,GQ,"Equatorial Guinea","Sub-Saharan Africa","Upper middle income",SL.UEM.TOTL.ZS,2025,8.337
+ERI,ER,"Eritrea","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,5.978
+EST,EE,"Estonia","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,8.313
+SWZ,SZ,"Eswatini","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,34.202
+ETH,ET,"Ethiopia","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,3.323
+FJI,FJ,"Fiji","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,5.347
+FIN,FI,"Finland","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,9.461
+FRA,FR,"France","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,7.542
+PYF,PF,"French Polynesia","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,11.662
+GAB,GA,"Gabon","Sub-Saharan Africa","Upper middle income",SL.UEM.TOTL.ZS,2025,20.154
+GMB,GM,"Gambia, The","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,6.521
+GEO,GE,"Georgia","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,12.097
+DEU,DE,"Germany","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,3.711
+GHA,GH,"Ghana","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,2.979
+GRC,GR,"Greece","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,8.54
+GUM,GU,"Guam","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,5.569
+GTM,GT,"Guatemala","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,2.604
+GIN,GN,"Guinea","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,5.163
+GNB,GW,"Guinea-Bissau","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,2.673
+GUY,GY,"Guyana","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,11.962
+HTI,HT,"Haiti","Latin America & Caribbean","Lower middle income",SL.UEM.TOTL.ZS,2025,14.944
+HND,HN,"Honduras","Latin America & Caribbean","Lower middle income",SL.UEM.TOTL.ZS,2025,4.92
+HKG,HK,"Hong Kong SAR, China","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,2.799
+HUN,HU,"Hungary","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,4.521
+ISL,IS,"Iceland","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,3.625
+IND,IN,"India","South Asia","Lower middle income",SL.UEM.TOTL.ZS,2025,4.219
+IDN,ID,"Indonesia","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,3.237
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.TOTL.ZS,2025,8.301
+IRQ,IQ,"Iraq","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.TOTL.ZS,2025,15.485
+IRL,IE,"Ireland","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,4.632
+ISR,IL,"Israel","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,3.489
+ITA,IT,"Italy","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,6.391
+JAM,JM,"Jamaica","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,3.286
+JPN,JP,"Japan","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,2.451
+JOR,JO,"Jordan","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.TOTL.ZS,2025,16.535
+KAZ,KZ,"Kazakhstan","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,4.771
+KEN,KE,"Kenya","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,5.449
+PRK,KP,"Korea, Dem. People's Rep.","East Asia & Pacific","Low income",SL.UEM.TOTL.ZS,2025,3.545
+KOR,KR,"Korea, Rep.","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,2.683
+KWT,KW,"Kuwait","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,2.181
+KGZ,KG,"Kyrgyz Republic","Europe & Central Asia","Lower middle income",SL.UEM.TOTL.ZS,2025,3.526
+LAO,LA,"Lao PDR","East Asia & Pacific","Lower middle income",SL.UEM.TOTL.ZS,2025,1.187
+LVA,LV,"Latvia","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,6.568
+LBN,LB,"Lebanon","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.TOTL.ZS,2023,10.985
+LSO,LS,"Lesotho","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,16.315
+LBR,LR,"Liberia","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,2.884
+LBY,LY,"Libya","Middle East, North Africa, Afghanistan & Pakistan","Upper middle income",SL.UEM.TOTL.ZS,2025,18.758
+LTU,LT,"Lithuania","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,6.731
+LUX,LU,"Luxembourg","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,6.343
+MAC,MO,"Macao SAR, China","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,2.347
+MDG,MG,"Madagascar","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,3.041
+MWI,MW,"Malawi","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,5.072
+MYS,MY,"Malaysia","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,3.764
+MDV,MV,"Maldives","South Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,4.514
+MLI,ML,"Mali","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,2.831
+MLT,MT,"Malta","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,2.896
+MRT,MR,"Mauritania","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,10.319
+MUS,MU,"Mauritius","Sub-Saharan Africa","Upper middle income",SL.UEM.TOTL.ZS,2025,5.635
+MEX,MX,"Mexico","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,2.673
+MDA,MD,"Moldova","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,1.505
+MNG,MN,"Mongolia","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,5.233
+MNE,ME,"Montenegro","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,13.572
+MAR,MA,"Morocco","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.TOTL.ZS,2025,9
+MOZ,MZ,"Mozambique","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,6.628
+MMR,MM,"Myanmar","East Asia & Pacific","Lower middle income",SL.UEM.TOTL.ZS,2025,3.047
+NAM,NA,"Namibia","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,19.291
+NPL,NP,"Nepal","South Asia","Lower middle income",SL.UEM.TOTL.ZS,2025,10.465
+NLD,NL,"Netherlands","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,3.874
+NCL,NC,"New Caledonia","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,11.174
+NZL,NZ,"New Zealand","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,5.076
+NIC,NI,"Nicaragua","Latin America & Caribbean","Lower middle income",SL.UEM.TOTL.ZS,2025,5.04
+NER,NE,"Niger","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,0.394
+NGA,NG,"Nigeria","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,3.064
+MKD,MK,"North Macedonia","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,12.256
+NOR,NO,"Norway","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,4.637
+OMN,OM,"Oman","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,3.251
+PAK,PK,"Pakistan","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.TOTL.ZS,2025,5.42
+PAN,PA,"Panama","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,8.36
+PNG,PG,"Papua New Guinea","East Asia & Pacific","Lower middle income",SL.UEM.TOTL.ZS,2025,2.571
+PRY,PY,"Paraguay","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,4.803
+PER,PE,"Peru","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,5.117
+PHL,PH,"Philippines","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,2.235
+POL,PL,"Poland","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,2.976
+PRT,PT,"Portugal","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,6.164
+PRI,PR,"Puerto Rico (US)","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,5.991
+QAT,QA,"Qatar","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,0.13
+ROU,RO,"Romania","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,5.992
+RUS,RU,"Russian Federation","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,2.133
+RWA,RW,"Rwanda","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,11.363
+WSM,WS,"Samoa","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,4.996
+STP,ST,"Sao Tome and Principe","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,9.132
+SAU,SA,"Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,3.038
+SEN,SN,"Senegal","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,2.735
+SRB,RS,"Serbia","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,7.123
+SLE,SL,"Sierra Leone","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,3.15
+SGP,SG,"Singapore","East Asia & Pacific","High income",SL.UEM.TOTL.ZS,2025,2.818
+SVK,SK,"Slovak Republic","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,5.359
+SVN,SI,"Slovenia","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,3.175
+SLB,SB,"Solomon Islands","East Asia & Pacific","Lower middle income",SL.UEM.TOTL.ZS,2025,1.431
+SOM,SO,"Somalia, Fed. Rep.","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,18.948
+ZAF,ZA,"South Africa","Sub-Saharan Africa","Upper middle income",SL.UEM.TOTL.ZS,2025,32.391
+SSD,SS,"South Sudan","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2023,12.374
+ESP,ES,"Spain","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,10.376
+LKA,LK,"Sri Lanka","South Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,4.005
+LCA,LC,"St. Lucia","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,9.452
+VCT,VC,"St. Vincent and the Grenadines","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,18.003
+SDN,SD,"Sudan","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2022,7.53
+SUR,SR,"Suriname","Latin America & Caribbean","Upper middle income",SL.UEM.TOTL.ZS,2025,7.834
+SWE,SE,"Sweden","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,8.694
+CHE,CH,"Switzerland","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,4.873
+SYR,SY,"Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan","Low income",SL.UEM.TOTL.ZS,2025,13.569
+TJK,TJ,"Tajikistan","Europe & Central Asia","Lower middle income",SL.UEM.TOTL.ZS,2025,6.931
+TZA,TZ,"Tanzania","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,1.572
+THA,TH,"Thailand","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,0.781
+TLS,TL,"Timor-Leste","East Asia & Pacific","Lower middle income",SL.UEM.TOTL.ZS,2025,1.592
+TGO,TG,"Togo","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,1.995
+TON,TO,"Tonga","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,2.008
+TTO,TT,"Trinidad and Tobago","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,3.329
+TUN,TN,"Tunisia","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.TOTL.ZS,2025,15.108
+TUR,TR,"Turkiye","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,8.52
+TKM,TM,"Turkmenistan","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2025,4.267
+UGA,UG,"Uganda","Sub-Saharan Africa","Low income",SL.UEM.TOTL.ZS,2025,2.746
+UKR,UA,"Ukraine","Europe & Central Asia","Upper middle income",SL.UEM.TOTL.ZS,2021,9.834
+ARE,AE,"United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan","High income",SL.UEM.TOTL.ZS,2025,2.174
+GBR,GB,"United Kingdom","Europe & Central Asia","High income",SL.UEM.TOTL.ZS,2025,4.746
+USA,US,"United States","North America","High income",SL.UEM.TOTL.ZS,2025,4.198
+URY,UY,"Uruguay","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,7.516
+UZB,UZ,"Uzbekistan","Europe & Central Asia","Lower middle income",SL.UEM.TOTL.ZS,2025,4.622
+VUT,VU,"Vanuatu","East Asia & Pacific","Lower middle income",SL.UEM.TOTL.ZS,2025,5.073
+VEN,VE,"Venezuela, RB","Latin America & Caribbean","Lower middle income",SL.UEM.TOTL.ZS,2025,5.307
+VNM,VN,"Viet Nam","East Asia & Pacific","Upper middle income",SL.UEM.TOTL.ZS,2025,1.523
+VIR,VI,"Virgin Islands (U.S.)","Latin America & Caribbean","High income",SL.UEM.TOTL.ZS,2025,11.443
+PSE,PS,"West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan","Lower middle income",SL.UEM.TOTL.ZS,2022,24.42
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan","Low income",SL.UEM.TOTL.ZS,2025,17.322
+ZMB,ZM,"Zambia","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,5.918
+ZWE,ZW,"Zimbabwe","Sub-Saharan Africa","Lower middle income",SL.UEM.TOTL.ZS,2025,9.293

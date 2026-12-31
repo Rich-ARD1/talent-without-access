@@ -1,0 +1,37 @@
+country,barrier,value
+Nigeria,Broadband,0.19
+Nigeria,Power cuts,82.49
+Nigeria,Payments,0.0
+Nigeria,Scam reputation,52.17
+Kenya,Broadband,4.21
+Kenya,Power cuts,74.61
+Kenya,Payments,1.0
+Kenya,Scam reputation,0.0
+Ghana,Broadband,0.81
+Ghana,Power cuts,73.76
+Ghana,Payments,0.0
+Ghana,Scam reputation,10.36
+South Africa,Broadband,5.43
+South Africa,Power cuts,92.02
+South Africa,Payments,1.0
+South Africa,Scam reputation,7.17
+Egypt,Broadband,12.51
+Egypt,Power cuts,35.63
+Egypt,Payments,0.0
+Egypt,Scam reputation,0.0
+India,Broadband,4.1
+India,Power cuts,15.37
+India,Payments,1.0
+India,Scam reputation,12.75
+Pakistan,Broadband,1.68
+Pakistan,Power cuts,50.68
+Pakistan,Payments,0.0
+Pakistan,Scam reputation,0.76
+Bangladesh,Broadband,8.32
+Bangladesh,Power cuts,71.35
+Bangladesh,Payments,0.0
+Bangladesh,Scam reputation,0.0
+Philippines,Broadband,8.06
+Philippines,Power cuts,43.93
+Philippines,Payments,1.0
+Philippines,Scam reputation,2.46
